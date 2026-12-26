@@ -1,0 +1,13 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Compare two routers on validation customers",
+  "run": {
+    "environment": "environments/cpu",
+    "command": ["python", "compare.py", "{output}"],
+    "sources": ["compare.py"],
+    "outputs": {
+      "comparison": {"path": "comparison.json", "role": "file"}
+    }
+  }
+}

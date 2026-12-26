@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated experiment state and local model caches
+runs/
+checkpoints/
+.cache/
+*.safetensors
+*.pt
+*.onnx
+.env.*
+!.env.example
