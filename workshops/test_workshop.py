@@ -39,3 +39,9 @@ class Score(unittest.TestCase):
         b = {"predictions":[{"seed":3,"weights":"xyz"}],"gold":{"b":1}}
         with self.assertRaises(ValueError):
             compare_fits(a,b)
+
+    def test_inspection_abstains_on_disagreement(self):
+        from inspection import decide
+        self.assertEqual(decide(["intact","scratched"],"agree"), "review")
+        self.assertEqual(decide(["intact","intact"],"agree"), "intact")
+        self.assertEqual(decide(["intact","review"],"agree"), "review")

@@ -1,0 +1,5 @@
+[
+ {"hypothesis": "The dim first camera will hide scratches. Expect more misses than false alarms.", "settings": {"views": [0], "rule": "agree"}},
+ {"hypothesis": "Switch to the independent bright camera. Expect fewer misses, but some false alarms may remain.", "settings": {"views": [1], "rule": "agree"}},
+ {"hypothesis": "Require both reports to agree. Expect fewer confident errors at the cost of excessive manual review.", "settings": {"views": [0, 1], "rule": "agree"}}
+]
