@@ -32,3 +32,10 @@ class Score(unittest.TestCase):
         gold = {"old-1":"ok", "new-1":"A"}
         r = score("language", gold, {"old-1":"A", "new-1":"A"})
         self.assertEqual((r["old"], r["new"]), (0, 1))
+
+    def test_final_uses_the_frozen_weights(self):
+        from audit import compare_fits
+        a = {"predictions":[{"seed":3,"weights":"abc"}],"gold":{"a":1}}
+        b = {"predictions":[{"seed":3,"weights":"xyz"}],"gold":{"b":1}}
+        with self.assertRaises(ValueError):
+            compare_fits(a,b)

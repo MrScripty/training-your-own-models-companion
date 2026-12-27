@@ -55,6 +55,14 @@ def filename(root, study, number, split):
     return root / study / f"{number:02}-{split}.json"
 
 
+def compare_fits(previous, current):
+    if previous["gold"].keys() & current["gold"].keys():
+        raise ValueError("validation cases repeated")
+    for a,b in zip(previous["predictions"], current["predictions"], strict=True):
+        if a["seed"] != b["seed"] or not a.get("weights") or a["weights"] != b.get("weights"):
+            raise ValueError("different fitted states")
+
+
 def audit(root, study, numbers, split):
     plan = recipes(study)
     reference = None
@@ -65,6 +73,10 @@ def audit(root, study, numbers, split):
         record = load(filename(root, study, n, split))
         if reference is None:
             reference = record["gold"]
+        if split == "test":
+            prior = load(filename(root, study, n, "validation"))
+            validate(prior, study, n, "validation", plan[n-1], prior["gold"])
+            compare_fits(prior,record)
         results[str(n)] = validate(record, study, n, split, plan[n-1], reference)
     return results
 

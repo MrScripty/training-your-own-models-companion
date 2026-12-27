@@ -8,5 +8,6 @@
  {"hypothesis": "Give those same additional labels directly to the student. Expect this simpler option to erase the advantage.", "settings": {"method": "direct", "extra_labels": 1792}},
  {"hypothesis": "Hard imitation with extra labels came close to the student with all labels. Try softened targets from the better teacher.", "settings": {"method": "soft", "extra_labels": 1792, "temperature": 2}},
  {"hypothesis": "Give the better teacher three quarters of the loss instead of half. If it supplies useful information, all seeds should improve on direct training.", "settings": {"method": "hard", "extra_labels": 1792, "weight": 0.75}},
- {"hypothesis": "Can half the additional labels buy the same gain? Hold the hard target mix fixed at one half.", "settings": {"method": "hard", "extra_labels": 896}}
+ {"hypothesis": "Can half the additional labels buy the same gain? Hold the hard target mix fixed at one half.", "settings": {"method": "hard", "extra_labels": 896}},
+ {"hypothesis": "Round 10 wins with 896 extra labels. Give those labels straight to the student. Expect the gap to shrink below two points.", "settings": {"method": "direct", "extra_labels": 896}}
 ]

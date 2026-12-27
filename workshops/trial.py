@@ -8,7 +8,7 @@ import time
 from importlib.metadata import version
 from pathlib import Path
 
-from audit import ROOT, SEEDS, digest, filename, load, recipes, validate
+from audit import ROOT, SEEDS, compare_fits, digest, filename, load, recipes, validate
 
 
 def run(study, number, root, final):
@@ -37,6 +37,8 @@ def run(study, number, root, final):
                   seconds=time.monotonic()-start, python=platform.python_version(),
                   packages={pkg: version(pkg) for pkg in module.PACKAGES})
     stats = validate(report, study, number, split, recipe, gold)
+    if final:
+        compare_fits(prior,report)
     if number != 1:
         baseline = filename(root, study, 1, split)
         if baseline.exists() and load(baseline)["gold"] != gold:
