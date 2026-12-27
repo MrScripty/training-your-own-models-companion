@@ -1,4 +1,5 @@
 """Run a named experiment once. Use a separate working directory for each study cycle."""
+
 import argparse
 import importlib
 import json
@@ -15,7 +16,7 @@ def run(study, number, root, final):
     plan = recipes(study)
     if not 1 <= number <= len(plan):
         raise ValueError("unknown trial")
-    recipe = plan[number-1]
+    recipe = plan[number - 1]
     split = "test" if final else "validation"
     path = filename(root, study, number, split)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -29,16 +30,27 @@ def run(study, number, root, final):
         validate(prior, study, number, "validation", recipe, prior["gold"])
     module = importlib.import_module(study)
     start = time.monotonic()
-    gold, predictions, info = module.experiment(recipe["settings"], split, path.parent, number)
+    gold, predictions, info = module.experiment(
+        recipe["settings"], split, path.parent, number
+    )
     if final and (gold.keys() & prior["gold"].keys()):
         raise ValueError("test overlaps validation")
-    report = dict(study=study, number=number, recipe=recipe, split=split, gold=gold,
-                  predictions=predictions, cases=digest(gold), info=info,
-                  seconds=time.monotonic()-start, python=platform.python_version(),
-                  packages={pkg: version(pkg) for pkg in module.PACKAGES})
+    report = dict(
+        study=study,
+        number=number,
+        recipe=recipe,
+        split=split,
+        gold=gold,
+        predictions=predictions,
+        cases=digest(gold),
+        info=info,
+        seconds=time.monotonic() - start,
+        python=platform.python_version(),
+        packages={pkg: version(pkg) for pkg in module.PACKAGES},
+    )
     stats = validate(report, study, number, split, recipe, gold)
     if final:
-        compare_fits(prior,report)
+        compare_fits(prior, report)
     if number != 1:
         baseline = filename(root, study, 1, split)
         if baseline.exists() and load(baseline)["gold"] != gold:

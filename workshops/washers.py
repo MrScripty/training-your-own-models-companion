@@ -1,4 +1,5 @@
 """Use the original renderer with new part identities, lighting and camera noise."""
+
 import hashlib
 import importlib.util
 from pathlib import Path
@@ -12,7 +13,9 @@ spec.loader.exec_module(source)
 def cases(study, split, count):
     for label in source.LABELS:
         for i in range(count):
-            part = hashlib.sha256(f"workshop/{study}/{split}/{label}/{i}".encode()).hexdigest()[:16]
+            part = hashlib.sha256(
+                f"workshop/{study}/{split}/{label}/{i}".encode()
+            ).hexdigest()[:16]
             for view in range(2):
                 yield dict(id=f"{part}-{view}", part=part, view=view, label=label)
 
