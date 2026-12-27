@@ -1,13 +1,13 @@
 """Evaluate selective routing against single, unrelated and mixed messages."""
 import csv
 import json
-import re
 import sys
 
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.linear_model import LogisticRegression
 
 from audit import ROOT, digest
+from suggest import suggest
 
 sys.path.insert(0,str(ROOT.parent/"projects/model-selection"))
 from prepare import prepare
@@ -50,9 +50,7 @@ def experiment(cfg, split, folder, number):
         if cfg.get("margin") and max(p)-sorted(p)[-2] < cfg["margin"]:
             decision = "review"
         if cfg.get("cues"):
-            cues = json.loads((ROOT/"data/desks.json").read_bytes())
-            found = [k for k,terms in cues.items() if any(re.search(r"\b"+term+r"\b",text.lower()) for term in terms)]
-            lookup = found[0] if len(found)==1 else "review"
+            lookup = suggest(text,cfg.get("exclude_jobs",False))
             if cfg["cues"] == "only":
                 decision = lookup
             elif lookup != decision:

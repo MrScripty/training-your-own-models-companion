@@ -50,3 +50,10 @@ class Score(unittest.TestCase):
         result = score("routing", {"a":"review","b":"invoice","c":"access"},
                        {"a":"invoice","b":"invoice","c":"review"})
         self.assertEqual((result["unsafe"], result["suggested"],result["correct"]), (1,2,1))
+
+    def test_courier_job_is_not_delivery(self):
+        from suggest import suggest
+        self.assertEqual(suggest("Can a courier apply for work?"), "review")
+        self.assertEqual(suggest("My parcel never arrived."), "delivery")
+        self.assertEqual(suggest("Invoice and password reset"), "review")
+        self.assertEqual(suggest(""), "review")
