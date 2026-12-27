@@ -4,5 +4,8 @@
  {"hypothesis": "After three passes expect better returns and a drop in old answers.", "settings": {"steps": 48}},
  {"hypothesis": "One pass was perfect on validation. Try a quarter pass to find the first failure boundary.", "settings": {"steps": 4}},
  {"hypothesis": "Half a pass may rescue the last formatting mistakes without repeating any new examples.", "settings": {"steps": 8}},
- {"hypothesis": "Increase the rate fivefold at the one-pass budget. If competing updates erase the old skill, retention should fall.", "settings": {"steps": 16, "rate": 0.001}}
+ {"hypothesis": "Increase the rate fivefold at the one-pass budget. If competing updates erase the old skill, retention should fall.", "settings": {"steps": 16, "rate": 0.001}},
+ {"hypothesis": "Four updates already worked. A single update might change punctuation before it fixes the fields.", "settings": {"steps": 1}},
+ {"hypothesis": "Try two updates to find whether both seeds learn the return form at the same pace.", "settings": {"steps": 2}},
+ {"hypothesis": "Mix two familiar notes into every six at the four-step budget. Expect better probe retention but weaker new formatting.", "settings": {"steps": 4, "old": 2}}
 ]
