@@ -1,0 +1,11 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Check work order splits against cached tokenizers",
+  "run": {
+    "environment": "environments/cpu",
+    "command": ["python", "prepare.py", "{output}/split", "--templates", "--offline"],
+    "sources": ["render.py", "prepare.py", "configs/models.json", "configs/split.json", "data/probes.json", "requirements.txt"],
+    "outputs": {"manifest": {"path": "split/manifest.json", "role": "file"}}
+  }
+}
