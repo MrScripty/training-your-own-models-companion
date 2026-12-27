@@ -1,6 +1,7 @@
 """Evaluate selective routing against single, unrelated and mixed messages."""
 import csv
 import json
+import re
 import sys
 
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -48,6 +49,14 @@ def experiment(cfg, split, folder, number):
             decision = "review"
         if cfg.get("margin") and max(p)-sorted(p)[-2] < cfg["margin"]:
             decision = "review"
+        if cfg.get("cues"):
+            cues = json.loads((ROOT/"data/desks.json").read_bytes())
+            found = [k for k,terms in cues.items() if any(re.search(r"\b"+term+r"\b",text.lower()) for term in terms)]
+            lookup = found[0] if len(found)==1 else "review"
+            if cfg["cues"] == "only":
+                decision = lookup
+            elif lookup != decision:
+                decision = "review"
         answers[key] = decision
         evidence[key] = [text,best,float(max(p))]
     return gold,[dict(seed=0,answers=answers,weights=weights,evidence=evidence)],dict(
