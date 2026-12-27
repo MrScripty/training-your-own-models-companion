@@ -45,3 +45,8 @@ class Score(unittest.TestCase):
         self.assertEqual(decide(["intact","scratched"],"agree"), "review")
         self.assertEqual(decide(["intact","intact"],"agree"), "intact")
         self.assertEqual(decide(["intact","review"],"agree"), "review")
+
+    def test_manual_review_does_not_count_as_a_suggestion(self):
+        result = score("routing", {"a":"review","b":"invoice","c":"access"},
+                       {"a":"invoice","b":"invoice","c":"review"})
+        self.assertEqual((result["unsafe"], result["suggested"],result["correct"]), (1,2,1))

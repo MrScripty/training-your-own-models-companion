@@ -25,6 +25,10 @@ def score(study, gold, answers):
     if study == "language":
         for tag in ("old", "new"):
             stats[tag] = sum(answers[k] == y for k,y in gold.items() if k.startswith(tag+"-"))
+    if study == "routing":
+        accepted = [(a,b) for a,b in pairs if b != "review"]
+        stats.update(unsafe=sum(a=="review" for a,_ in accepted), suggested=len(accepted),
+                     correct=sum(a==b for a,b in accepted))
     stats["accuracy"] = stats["right"] / stats["n"]
     return stats
 

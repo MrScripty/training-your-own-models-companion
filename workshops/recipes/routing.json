@@ -1,0 +1,5 @@
+[
+ {"hypothesis": "The deployed cutoff will suggest an unrelated desk at least once.", "settings": {"threshold": 0.6}},
+ {"hypothesis": "A higher threshold may remove unsafe suggestions, at the expense of too many valid ones.", "settings": {"threshold": 0.8}},
+ {"hypothesis": "Teach a fifth review class. It may catch unrelated requests, but mixtures will still look familiar.", "settings": {"threshold": 0.6, "reject": true}}
+]
