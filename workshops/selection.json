@@ -23,5 +23,14 @@
     ],
     "recipes": "7f018c22c5282867f984f3116f9d5e252306b562091a002c74feaf22540f3bb2",
     "reason": "Both round 7 and 11 qualify, but the desk list with a hiring check covers 21 correct requests against 11 and 14. Lock the standard-library rule alongside the original classifier. Retain review as the fallback."
+  },
+  "inspection": {
+    "rounds": [
+      1,
+      4,
+      9
+    ],
+    "recipes": "0d4f44a7e926c4c5f7f2286d7cadf209298f22199c43a001ca28f09848f056c0",
+    "reason": "Keep native resolution when available. For the reduced feed, round 9 removes all missed damage on both seeds with more correct automatic calls than the agreement rule. Compare with native and reduced single views."
   }
 }
