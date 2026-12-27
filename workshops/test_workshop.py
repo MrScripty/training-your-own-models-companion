@@ -57,3 +57,9 @@ class Score(unittest.TestCase):
         self.assertEqual(suggest("My parcel never arrived."), "delivery")
         self.assertEqual(suggest("Invoice and password reset"), "review")
         self.assertEqual(suggest(""), "review")
+
+    def test_rescan_uses_a_clear_view_before_passing(self):
+        from inspection import decide
+        self.assertEqual(decide(["intact","scratched"], "rescan"), "scratched")
+        self.assertEqual(decide(["chipped","intact"], "rescan"), "chipped")
+        self.assertEqual(decide([], "rescan"), "review")

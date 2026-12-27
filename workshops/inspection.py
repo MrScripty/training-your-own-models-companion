@@ -21,6 +21,8 @@ def decide(votes, rule):
         return "review"
     if rule == "agree":
         return votes[0] if len(set(votes)) == 1 else "review"
+    if rule == "rescan":
+        return votes[1] if votes[0] in ("intact","review") else votes[0]
     raise ValueError(rule)
 
 
@@ -46,16 +48,19 @@ def experiment(cfg,split,folder,number):
     for seed in SEEDS["inspection"]:
         reader = obs["readers"][str(seed)]
         answers = {}
+        calls = 0
         for part in obs["gold"]:
             votes = [condition(reader["texts"][f"{part}-{i}"]) for i in cfg["views"]]
-            if tiny:
+            if tiny and not cfg.get("neighbors_only"):
                 stressed = tiny["readers"][str(seed)]
                 if stressed["weights"] != reader["weights"]:
                     raise ValueError("different adapter")
                 votes.insert(0,condition(stressed["texts"][part+"-0"]))
             if cfg.get("neighbor"):
                 votes.append((tiny or obs)["neighbors"][part+"-0"][0])
+            if cfg["rule"] == "rescan":
+                calls += int(votes[0] in ("intact","review"))
             answers[part] = decide(votes,cfg["rule"])
         records.append(dict(seed=seed, weights=digest([reader["weights"],obs["encoder"]]),
-                            answers=answers, missing=decide([],cfg["rule"])))
+                            answers=answers, rescans=calls, missing=decide([],cfg["rule"])))
     return obs["gold"],records,dict(observations=digest(obs),reduced=digest(tiny),device=obs["device"])
