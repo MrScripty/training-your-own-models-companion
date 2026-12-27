@@ -1,0 +1,13 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Check three cached tokenizers",
+  "run": {
+    "environment": "environments/cpu",
+    "command": ["python", "render.py", "{output}/templates.json", "--offline"],
+    "sources": ["render.py", "configs/models.json", "data/probes.json", "requirements.txt"],
+    "outputs": {
+      "audit": {"path": "templates.json", "role": "file"}
+    }
+  }
+}
