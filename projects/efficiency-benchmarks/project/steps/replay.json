@@ -1,0 +1,27 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Charge the teacher to the student",
+  "run": {
+    "environment": "environments/cpu",
+    "command": [
+      "python",
+      "summarize.py",
+      "receipts",
+      "--final-test",
+      "--out",
+      "{output}/scores.json"
+    ],
+    "sources": [
+      "summarize.py",
+      "receipts/validation/receipt.json",
+      "receipts/test/receipt.json"
+    ],
+    "outputs": {
+      "scores": {
+        "path": "scores.json",
+        "role": "file"
+      }
+    }
+  }
+}
