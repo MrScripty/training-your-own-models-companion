@@ -1,0 +1,31 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Review shuffled paper cutouts",
+  "run": {
+    "environment": "environments/cpu",
+    "command": [
+      "python",
+      "evaluate.py",
+      "receipts",
+      "--out",
+      "{output}/result.json"
+    ],
+    "sources": [
+      "evaluate.py",
+      "prompts.jsonl",
+      "configs/study.json",
+      "receipts/measurements.json",
+      "receipts/sd/receipt.json",
+      "receipts/z/receipt.json",
+      "receipts/scores.csv",
+      "receipts/blind.jpg"
+    ],
+    "outputs": {
+      "scores": {
+        "path": "result.json",
+        "role": "file"
+      }
+    }
+  }
+}
