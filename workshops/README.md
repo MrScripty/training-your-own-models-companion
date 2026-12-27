@@ -82,3 +82,16 @@ python -m tuldok_project plan project --all --json
 ```
 
 Each step runs the same offline walkthrough for one decision and writes `decision.json`. Building all also reveals final comparisons. The [managed record](managed.json) lists all run IDs, file hashes and the unchanged plan. All 68 outputs matched standalone replay. The managed jobs grade existing results. Use the Python training commands to change the predictions. Regenerate definitions with `python definitions.py` after changing a study. The unit test compares every declared source list to the generator.
+
+## Repeatability
+
+All 62 validation rounds ran again from a clean checkout at `079a744`, including both pairs of parent fits. The [comparison](replication.json) contains digests for each seed and round. Each search decision is the entire ordered shortlist. For a complete rerun in a single output root, use `python replicate.py runs`. For one study add `--study vision` or another name.
+
+The newly trained inspection adapters had different weights. Across two seeds and ten policies, 29 of 960 decisions changed. These decisions share parts and camera readings. We repeated the same locked inspection comparison with those adapters, without tuning again. The native control was sensitive to the new fit. The selected rescan still passed both seeds. We have not isolated why the weights differed. The same test panel supplies no extra independent cases.
+
+```sh
+python replicate.py repeat --study inspection
+python walk.py inspection --root repeat --final-test
+```
+
+The [second set of readings](repeat/inspection) preserves those differences separately. All other studies reproduced the full validation predictions. Their original locked test predictions remain the only scored confirmation. All commands used cached model files and existing environments.
