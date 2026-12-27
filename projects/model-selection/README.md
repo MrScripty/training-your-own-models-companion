@@ -75,3 +75,7 @@ Review the plan before approving each build. Bind one environment at a time. A s
 Repeat the build without changes. The unchanged plan should have zero steps to build. In the spare clone, append a comment to `prepare.py`, then commit just that file. Repeat the plan and build. Expect the preparation step and both readers to rebuild. Even a harmless edit changes a declared source. Tuldok cannot infer that predictions should stay the same.
 
 For each baseline, compare both managed output files against `receipts/routing/validation/<method>.json`. Keep ordered pairs of case ID and probability vector. Both builds reproduced all 24 pairs per method exactly on the same host. Timing and source fingerprints can differ. The recorded digest is SHA-256 of Python's `json.dumps([(r["id"], r["probabilities"]) for r in cases]).encode()`. The receipt covers a single installation, with no cross-machine reproducibility claim.
+
+## Build an offline application
+
+The [independent project](../../docs/independent-project.md) exports the retained word model, rechecks every validation probability and sends twenty new requests through a portable Python application. Its release decision includes a manual fallback.

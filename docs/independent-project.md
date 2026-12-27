@@ -25,3 +25,11 @@ Freeze the application and the three decision rules before reading the new messa
 ```sh
 python export_router.py runs/desk --new-desk
 ```
+
+## Keep the desk manual
+
+The [new desk replay](../projects/model-selection/receipts/desk/new-desk.json) used the package frozen at `d17d825`. The archive occupied 9,749 bytes on the recorded build. Ten suggestions for twenty inputs met coverage. Nine correct suggestions among ten met selective accuracy. One review-only case got a suggestion, which failed the last requirement.
+
+Read n20. “Can I speak to someone about a job?” received delivery with a top score near 0.714. Familiar words can outweigh the absence of the right desk. The current fallback catches unknown vocabulary and lower scores, and misses some confident errors. Keep every request with a person. An out-of-scope detector would need new training examples, fresh customers and its own rejection check. Do not raise the threshold just past the observed mistake and call that a tested fix.
+
+The app is a local exercise. It reads a command argument and prints one result. Use synthetic inputs. The shell may retain command history. If you rebuild with a different Python or compression library, compare outputs and record the new archive hash before use.

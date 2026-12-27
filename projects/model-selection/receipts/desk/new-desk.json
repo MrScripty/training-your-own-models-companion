@@ -1,0 +1,373 @@
+{
+ "sha256": "6fa455016a55dd120017db11b98390d1eb794cdd5710cbad4c8dd20f2e599169",
+ "cases": [
+  {
+   "id": "n01",
+   "label": "access",
+   "text": "The login page forgets me between screens.",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "access",
+   "probabilities": [
+    0.6752657410345987,
+    0.10207729226778187,
+    0.10542966473097728,
+    0.11722730196664216
+   ]
+  },
+  {
+   "id": "n02",
+   "label": "invoice",
+   "text": "Can I have a tax receipt for last quarter?",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "invoice",
+   "probabilities": [
+    0.060708960053569135,
+    0.03679763356528295,
+    0.7978103042404475,
+    0.10468310214070044
+   ]
+  },
+  {
+   "id": "n03",
+   "label": "refund",
+   "text": "How long until the duplicate payment is reversed?",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "review",
+   "probabilities": [
+    0.11430122128007722,
+    0.22834652669950925,
+    0.3193737574296868,
+    0.3379784945907267
+   ]
+  },
+  {
+   "id": "n04",
+   "label": "delivery",
+   "text": "I moved yesterday and need the parcel redirected.",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "review",
+   "probabilities": [
+    0.11366706843026125,
+    0.3270545876640468,
+    0.26488530122688214,
+    0.2943930426788098
+   ]
+  },
+  {
+   "id": "n05",
+   "label": "access",
+   "text": "No code arrived after I tried to reset my password.",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "review",
+   "probabilities": [
+    0.5879683908010882,
+    0.21165586615479884,
+    0.0748613401859563,
+    0.1255144028581567
+   ]
+  },
+  {
+   "id": "n06",
+   "label": "invoice",
+   "text": "The billing address on my invoice needs correcting.",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "invoice",
+   "probabilities": [
+    0.060109231344775964,
+    0.1811354908855057,
+    0.6860722631800351,
+    0.07268301458968324
+   ]
+  },
+  {
+   "id": "n07",
+   "label": "refund",
+   "text": "The workshop was canceled. Please put the fee back on my card.",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "refund",
+   "probabilities": [
+    0.03917861837831794,
+    0.0525020336904499,
+    0.08398447492735701,
+    0.8243348730038752
+   ]
+  },
+  {
+   "id": "n08",
+   "label": "delivery",
+   "text": "My tracking number has shown the same depot for a week.",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "review",
+   "probabilities": [
+    0.13547840022926605,
+    0.5450774400279166,
+    0.1436217906708962,
+    0.1758223690719212
+   ]
+  },
+  {
+   "id": "n09",
+   "label": "access",
+   "text": "Please unlock this account before our meeting.",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "review",
+   "probabilities": [
+    0.3939948095117366,
+    0.19171882787657246,
+    0.26505656341203626,
+    0.14922979919965465
+   ]
+  },
+  {
+   "id": "n10",
+   "label": "invoice",
+   "text": "Our accountant needs a PDF of the March bill.",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "invoice",
+   "probabilities": [
+    0.05627317029445997,
+    0.09071672245073602,
+    0.7515596411275312,
+    0.10145046612727288
+   ]
+  },
+  {
+   "id": "n11",
+   "label": "refund",
+   "text": "I want my money back for the broken vase.",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "refund",
+   "probabilities": [
+    0.08204731289408723,
+    0.04892131673529596,
+    0.11810309252721052,
+    0.7509282778434063
+   ]
+  },
+  {
+   "id": "n12",
+   "label": "delivery",
+   "text": "The box went next door. Can the driver collect it?",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "delivery",
+   "probabilities": [
+    0.09300485928657522,
+    0.6466809469465254,
+    0.10329383081786397,
+    0.1570203629490353
+   ]
+  },
+  {
+   "id": "n13",
+   "label": "access",
+   "text": "Signing in with the new phone fails every time.",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "review",
+   "probabilities": [
+    0.4911015718591795,
+    0.1472741374064859,
+    0.12154018965642491,
+    0.24008410107790967
+   ]
+  },
+  {
+   "id": "n14",
+   "label": "invoice",
+   "text": "Please issue a separate receipt for each order.",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "invoice",
+   "probabilities": [
+    0.07855064641558894,
+    0.12306830715081639,
+    0.7030005604677324,
+    0.0953804859658622
+   ]
+  },
+  {
+   "id": "n15",
+   "label": "refund",
+   "text": "Can you return my deposit now that I handed in the keys?",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "review",
+   "probabilities": [
+    0.23843482772540964,
+    0.10142296088491719,
+    0.1014319243915943,
+    0.5587102869980789
+   ]
+  },
+  {
+   "id": "n16",
+   "label": "delivery",
+   "text": "Does the courier come on weekends?",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "delivery",
+   "probabilities": [
+    0.05239717036478236,
+    0.7096003415869583,
+    0.11127344723923466,
+    0.12672904080902475
+   ]
+  },
+  {
+   "id": "n17",
+   "label": "review",
+   "text": "What are the store hours?",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "review",
+   "probabilities": [
+    0.1796079310923556,
+    0.3630274818388269,
+    0.13497208842303104,
+    0.32239249864578645
+   ]
+  },
+  {
+   "id": "n18",
+   "label": "review",
+   "text": "My invoice is missing and my package is late.",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "review",
+   "probabilities": [
+    0.242740972852028,
+    0.2420022142487108,
+    0.18099107806663797,
+    0.3342657348326233
+   ]
+  },
+  {
+   "id": "n19",
+   "label": "review",
+   "text": "Do any of your coats come in green?",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "review",
+   "probabilities": [
+    0.5373193190023103,
+    0.13616633536379377,
+    0.2388146192226387,
+    0.0876997264112572
+   ]
+  },
+  {
+   "id": "n20",
+   "label": "review",
+   "text": "Can I speak to someone about a job?",
+   "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+   ],
+   "desk": "delivery",
+   "probabilities": [
+    0.09520725127580935,
+    0.7144226952921252,
+    0.1557286218564125,
+    0.03464143157565292
+   ]
+  }
+ ],
+ "data_sha256": "8afc2adf2410d4cc1326a2ef016e35818720863a3a6338e2005ef730d8e4e0e6",
+ "holdout": {
+  "total": 20,
+  "suggested": 10,
+  "correct": 9,
+  "unsafe": 1
+ },
+ "passes": false
+}
