@@ -34,6 +34,6 @@ Finish with the [independent project](docs/independent-project.md). Build the po
 
 Each project has its own dependencies, optional Tuldok definitions and saved cases. Start with the CPU replay commands in its README. Training a model is a separate choice. Use a fresh destination for each experiment and keep the original receipts intact. The machine used for the recorded fits had a shared 24 GB laptop GPU. Times include local conditions. The [experiment guide](docs/experiments.md) explains how to report another machine.
 
-The [book expansion plan](https://github.com/bc-ai-ecosystem/training-your-own-models/blob/expansion/modern-models/plans/modern-models/plan.md) maps these projects to the comparison chapters. Existing edition 2 examples remain in the [book repository](https://github.com/bc-ai-ecosystem/training-your-own-models/tree/main/companion).
+The [published book](https://bc-ai-ecosystem.github.io/training-your-own-models/) includes the chapters and offline download. The [book expansion plan](https://github.com/bc-ai-ecosystem/training-your-own-models/blob/main/plans/modern-models/plan.md) maps these projects to the comparison chapters. Existing edition 2 examples remain in the [book repository](https://github.com/bc-ai-ecosystem/training-your-own-models/tree/main/companion).
 
 Read the [experiment guide](docs/experiments.md) before adding a comparison. The [Apache 2.0 license](LICENSE) covers this repository's original materials. Check separate terms before downloading or sharing external weights and data.
