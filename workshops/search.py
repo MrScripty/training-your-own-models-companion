@@ -35,6 +35,10 @@ def rank(cfg,query,words,vectors,rows):
         return vectors
     if method=="fusion":
         return fuse(words,vectors)
+    if method=="boost":
+        return vectors + cfg["weight"]*words
+    if method=="switch":
+        return words if words.max() >= cfg["minimum"] else vectors
     raise ValueError(method)
 
 

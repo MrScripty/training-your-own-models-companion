@@ -1,5 +1,8 @@
 [
  {"hypothesis": "MiniLM should handle new paraphrases better than short codes.", "settings": {"method": "mini"}},
  {"hypothesis": "Exact word overlap should rescue hyphenated tickets but fail when the dash goes missing.", "settings": {"method": "words"}},
- {"hypothesis": "Equal reciprocal rank votes should help codes while hurting plain questions, as in the earlier study.", "settings": {"method": "fusion"}}
+ {"hypothesis": "Equal reciprocal rank votes should help codes while hurting plain questions, as in the earlier study.", "settings": {"method": "fusion"}},
+ {"hypothesis": "A quarter vote from word similarity should break ties without undoing most plain matches.", "settings": {"method": "boost", "weight": 0.25}},
+ {"hypothesis": "Give raw similarities equal weight to lift tickets further. Check plain losses.", "settings": {"method": "boost", "weight": 1}},
+ {"hypothesis": "Use word scores only for strong matches. Weak lexical evidence may be hurting compact tickets.", "settings": {"method": "switch", "minimum": 0.3}}
 ]
