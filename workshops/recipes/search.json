@@ -1,0 +1,5 @@
+[
+ {"hypothesis": "MiniLM should handle new paraphrases better than short codes.", "settings": {"method": "mini"}},
+ {"hypothesis": "Exact word overlap should rescue hyphenated tickets but fail when the dash goes missing.", "settings": {"method": "words"}},
+ {"hypothesis": "Equal reciprocal rank votes should help codes while hurting plain questions, as in the earlier study.", "settings": {"method": "fusion"}}
+]

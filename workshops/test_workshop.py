@@ -63,3 +63,8 @@ class Score(unittest.TestCase):
         self.assertEqual(decide(["intact","scratched"], "rescan"), "scratched")
         self.assertEqual(decide(["chipped","intact"], "rescan"), "chipped")
         self.assertEqual(decide([], "rescan"), "review")
+
+    def test_rank_three_counts_but_four_misses(self):
+        gold = {"plain-a":"x","plain-b":"y"}
+        result = score("search", gold, {"plain-a":["a","b","x"],"plain-b":["c","d","e"]})
+        self.assertEqual((result["plain3"],result["plain1"]), (1,0))

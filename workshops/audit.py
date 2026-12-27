@@ -29,6 +29,14 @@ def score(study, gold, answers):
         accepted = [(a,b) for a,b in pairs if b != "review"]
         stats.update(unsafe=sum(a=="review" for a,_ in accepted), suggested=len(accepted),
                      correct=sum(a==b for a,b in accepted))
+    if study == "search":
+        if any(len(v) != 3 or len(set(v))!=3 for v in answers.values()):
+            raise ValueError("three distinct ranks required")
+        for group in ("plain","ticket","compact"):
+            ids = [i for i in gold if i.startswith(group+"-")]
+            for depth in (1,3):
+                stats[group+str(depth)] = sum(gold[i] in answers[i][:depth] for i in ids)
+        stats["right"] = sum(gold[i]==answers[i][0] for i in gold)
     stats["accuracy"] = stats["right"] / stats["n"]
     return stats
 
