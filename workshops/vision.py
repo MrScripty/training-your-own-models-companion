@@ -28,6 +28,9 @@ def encode(rows):
 def fit(model, x, y, seed, cfg):
     groups = [{"params":model.head.parameters(), "lr":.003}]
     if cfg["tune"]:
+        if cfg.get("last_only"):
+            model.backbone.requires_grad_(False)
+            model.backbone.features[-1].requires_grad_(True)
         groups.append({"params":model.backbone.parameters(), "lr":cfg.get("rate", .00003)})
     opt = torch.optim.AdamW(groups)
     model.train()
