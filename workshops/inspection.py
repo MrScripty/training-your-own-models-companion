@@ -33,13 +33,29 @@ def experiment(cfg,split,folder,number):
             json.dump(obs,out,allow_nan=False)
             out.write("\n")
     obs = load(path)
+    tiny = None
+    if cfg.get("tiny"):
+        reduced = folder/f"reduced-{split}.json"
+        if not reduced.exists():
+            from capture import low_resolution
+            with reduced.open("x") as stream:
+                json.dump(low_resolution(folder,split),stream,allow_nan=False)
+                stream.write("\n")
+        tiny = load(reduced)
     records = []
     for seed in SEEDS["inspection"]:
         reader = obs["readers"][str(seed)]
         answers = {}
         for part in obs["gold"]:
             votes = [condition(reader["texts"][f"{part}-{i}"]) for i in cfg["views"]]
+            if tiny:
+                stressed = tiny["readers"][str(seed)]
+                if stressed["weights"] != reader["weights"]:
+                    raise ValueError("different adapter")
+                votes.insert(0,condition(stressed["texts"][part+"-0"]))
+            if cfg.get("neighbor"):
+                votes.append((tiny or obs)["neighbors"][part+"-0"][0])
             answers[part] = decide(votes,cfg["rule"])
         records.append(dict(seed=seed, weights=digest([reader["weights"],obs["encoder"]]),
                             answers=answers, missing=decide([],cfg["rule"])))
-    return obs["gold"],records,dict(observations=digest(obs),device=obs["device"])
+    return obs["gold"],records,dict(observations=digest(obs),reduced=digest(tiny),device=obs["device"])

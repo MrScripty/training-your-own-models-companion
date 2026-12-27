@@ -68,3 +68,15 @@ def measure(folder, split):
                 checkpoint=load(SOURCE/"configs/run.json"), encoder=washers.source.STUDY["models"]["dino"],
                 device=torch.cuda.get_device_name(),peak_mib=torch.cuda.max_memory_allocated()/2**20)
     return data
+
+
+def low_resolution(folder, split):
+    """A 32-pixel camera feed enlarged to the normal input size."""
+    path = folder/("small-"+split)
+    path.mkdir(parents=True,exist_ok=True)
+    rows = [r for r in washers.cases("inspection",split,16) if r["view"]==0]
+    for row in rows:
+        original = folder/("images-"+split)/(row["id"]+".png")
+        with Image.open(original) as im:
+            im.resize((32,32),Image.Resampling.BOX).resize((256,256),Image.Resampling.BILINEAR).save(path/(row["id"]+".png"))
+    return dict(neighbors=neighbors(path,rows),readers={str(s):reports(path,rows,s) for s in SEEDS["inspection"]})
