@@ -32,5 +32,13 @@
     ],
     "recipes": "0d4f44a7e926c4c5f7f2286d7cadf209298f22199c43a001ca28f09848f056c0",
     "reason": "Keep native resolution when available. For the reduced feed, round 9 removes all missed damage on both seeds with more correct automatic calls than the agreement rule. Compare with native and reduced single views."
+  },
+  "language": {
+    "rounds": [
+      1,
+      4
+    ],
+    "recipes": "a310b7aefa8b4bccbbcc1238a37007f60298b3432c23dd79528f46e7e2d9bb6f",
+    "reason": "Round 4 ties the best worst-seed score across both formats at the shortest successful duration. It needs no replay examples. Check it against the unchanged adapter."
   }
 }
