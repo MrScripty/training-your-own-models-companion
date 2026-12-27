@@ -1,0 +1,114 @@
+{
+  "model": "z",
+  "config": {
+    "sd": [
+      "stabilityai/sd-turbo",
+      "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+      4
+    ],
+    "vae": [
+      "madebyollin/taesd",
+      "614f76814bbe30edbe2e627ace1c2234c81a2c0e"
+    ],
+    "z": [
+      "Tongyi-MAI/Z-Image-Turbo",
+      "f332072aa78be7aecdf3ee76d5c247082da564a6",
+      9
+    ],
+    "seeds": [
+      17,
+      29,
+      41
+    ],
+    "size": 512
+  },
+  "prompts": [
+    {
+      "id": "boot",
+      "text": "A single blue rain boot cut from paper, centered on cream paper. No lettering."
+    },
+    {
+      "id": "pears",
+      "text": "Two green pears cut from paper, side by side on cream paper. No lettering."
+    },
+    {
+      "id": "pair",
+      "text": "A red square to the left of a blue circle, both cut from paper, on cream paper. No lettering."
+    },
+    {
+      "id": "star",
+      "text": "A yellow five-pointed paper star with a round hole in its center, on cream paper. No lettering."
+    }
+  ],
+  "files": [
+    {
+      "file": "boot-17.png",
+      "seconds": 15.715937745000701,
+      "sha256": "27ef9d15f7ec91d563bc574fb2d494c653b84038d0059b1e207e6594588d9693"
+    },
+    {
+      "file": "boot-29.png",
+      "seconds": 14.006664821001323,
+      "sha256": "682d8928d2b5273707872753685becb6a5032bb8eec9306965e9b61da729a75e"
+    },
+    {
+      "file": "boot-41.png",
+      "seconds": 13.932746357000724,
+      "sha256": "eec5b432a2cdd8658b52c00fb808020eab0793e045f368f694d9ba0db6f1bd0d"
+    },
+    {
+      "file": "pears-17.png",
+      "seconds": 13.953926063000836,
+      "sha256": "81b0f718053bd4ff5d556b46b7a8fbe7235db8fc883f34df613d384933448166"
+    },
+    {
+      "file": "pears-29.png",
+      "seconds": 13.942033653998806,
+      "sha256": "b8b225e571ab6db081e0055c67d30918e229ab8252554c60e7ff86731e3bb460"
+    },
+    {
+      "file": "pears-41.png",
+      "seconds": 14.03325648199825,
+      "sha256": "6a0c5f91b1fde8b666431eac82d6b16563f2b7563f4f5809f9172224dae4f7b4"
+    },
+    {
+      "file": "pair-17.png",
+      "seconds": 13.980559022002126,
+      "sha256": "7a095bd124330d0539cfb9d93cc92aefb1a9474971f57ae07e8f3862f111e3da"
+    },
+    {
+      "file": "pair-29.png",
+      "seconds": 13.900908750998497,
+      "sha256": "07490a785aabb01ff90b067cda29a834a26aba53a55287d0c042bef323404a0c"
+    },
+    {
+      "file": "pair-41.png",
+      "seconds": 13.95600462099901,
+      "sha256": "6a2ec455b3ac8d21f5d59121885f0c312ef75b5813ba53e2cc384c3ab3a14fce"
+    },
+    {
+      "file": "star-17.png",
+      "seconds": 14.002080341000692,
+      "sha256": "ea31d3dd8bead6de89ce07b265d7d34322f5a8dc8feb82c5220934cd6599d22b"
+    },
+    {
+      "file": "star-29.png",
+      "seconds": 13.979136136000307,
+      "sha256": "4ca9615a73d74465c90151d5295756b1437e772bf74572a377066517154c661d"
+    },
+    {
+      "file": "star-41.png",
+      "seconds": 13.959392194999964,
+      "sha256": "bc9b9bf9dfa66cd63c955bd0b4df3e1bd547e46aa297501e1cb6266da4806522"
+    }
+  ],
+  "python": "3.14.7",
+  "device": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "packages": {
+    "torch": "2.15.0+cu134",
+    "diffusers": "0.43.0",
+    "transformers": "5.22.2",
+    "accelerate": "1.15.0"
+  },
+  "peak_mib": 11966.66357421875
+}

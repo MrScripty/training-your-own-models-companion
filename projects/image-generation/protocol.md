@@ -1,0 +1,7 @@
+# Can we order a page of paper cutouts?
+
+Compare two untouched generators as complete recipes at 512 square. Neither was trained here. SD-Turbo uses the chapter's tiny decoder, FP16 and four steps. Z-Image-Turbo uses its own decoder, BF16, nine scheduler steps and CPU offload by component. Both use zero guidance. Equal seeds identify repeated trials. Different latent shapes and samplers prevent matching noise exactly. Fix four new prompts before looking. Use one separate warm-up and keep all twelve images per recipe. Record warm seconds per sample and peak GPU allocation. The comparison includes offload overhead. No resolution or speed optimum is claimed.
+
+Shuffle the images before scoring. Give one content point for the requested objects, colors, count and geometry together. For the star require an actual circular opening. Give a separate presentation point for a paper cutout on cream with no visible lettering. Require both on at least nine of twelve images and at least one success per prompt. Keep the two scores separate in the record. A single reviewer can misjudge cream or material. Review the numbered sheet yourself.
+
+Measure variation within each prompt using mean pairwise root mean squared RGB difference at 64 square. Compare each image to the 192 training cards from the chapter with the same distance. Flag gaps below 0.05 for inspection. Those original cards are a known local reference set. The pretraining corpora are unknown. This exercise cannot clear either model for copying.

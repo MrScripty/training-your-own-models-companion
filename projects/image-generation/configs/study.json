@@ -1,0 +1,6 @@
+{
+  "sd": ["stabilityai/sd-turbo", "b261bac6fd2cf515557d5d0707481eafa0485ec2", 4],
+  "vae": ["madebyollin/taesd", "614f76814bbe30edbe2e627ace1c2234c81a2c0e"],
+  "z": ["Tongyi-MAI/Z-Image-Turbo", "f332072aa78be7aecdf3ee76d5c247082da564a6", 9],
+  "seeds": [17, 29, 41], "size": 512
+}
