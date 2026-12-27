@@ -1,0 +1,10 @@
+{
+  "vision": {
+    "rounds": [
+      1,
+      4
+    ],
+    "recipes": "15c628c813278a729b9aa584bbe0a86b05d429e597e23d8420057a9345038432",
+    "reason": "Select the 48-step update with fixed normalization. It ties 96 steps while costing fewer updates. Compare with a frozen head."
+  }
+}
