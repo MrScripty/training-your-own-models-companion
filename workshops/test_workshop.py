@@ -27,3 +27,8 @@ class Score(unittest.TestCase):
     def test_distillation_reports_paired_wins(self):
         result = score("distill", {"a":0,"b":1}, {"a":1,"b":1})
         self.assertEqual(result["accuracy"], 0.5)
+
+    def test_forgetting_is_visible(self):
+        gold = {"old-1":"ok", "new-1":"A"}
+        r = score("language", gold, {"old-1":"A", "new-1":"A"})
+        self.assertEqual((r["old"], r["new"]), (0, 1))

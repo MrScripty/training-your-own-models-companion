@@ -1,0 +1,5 @@
+[
+ {"hypothesis": "The status adapter should keep the old form but struggle with an unrelated JSON contract.", "settings": {"steps": 0}},
+ {"hypothesis": "Continue for one pass on returns only. Expect formatting to arrive before correct decisions.", "settings": {"steps": 16}},
+ {"hypothesis": "After three passes expect better returns and a drop in old answers.", "settings": {"steps": 48}}
+]

@@ -22,6 +22,9 @@ def score(study, gold, answers):
         stats.update(false=sum(a == "intact" and b not in ("intact", "review") for a, b in pairs),
                      miss=sum(a != "intact" and b == "intact" for a, b in pairs),
                      review=sum(b == "review" for _, b in pairs))
+    if study == "language":
+        for tag in ("old", "new"):
+            stats[tag] = sum(answers[k] == y for k,y in gold.items() if k.startswith(tag+"-"))
     stats["accuracy"] = stats["right"] / stats["n"]
     return stats
 
