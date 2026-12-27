@@ -18,7 +18,7 @@ Open `runs/first/comparison.json`. Which customer did both methods get wrong? Se
 
 | Project | Available now |
 |---|---|
-| [Model selection](projects/model-selection/) | CPU example, tests and Tuldok definition |
+| [Model selection](projects/model-selection/) | Five CPU methods, paired run evidence, tests and Tuldok baseline definitions |
 | [Language adaptation](projects/language-adaptation/) | Experiment brief |
 | [Vision transfer](projects/vision-transfer/) | Experiment brief |
 | [Multimodal training](projects/multimodal-training/) | Experiment brief |

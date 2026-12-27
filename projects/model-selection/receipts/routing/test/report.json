@@ -1,0 +1,155 @@
+{
+  "identity": {
+    "manifest": "4395ced05f495a0dad97225938ed189405fcfe92d9e32fbd959e03e5b79a54ad",
+    "files": {
+      "fit.py": "92a7d8f606f7516c06e7e0b2cfba7e143e057083798bb9e604e0e81478971f04",
+      "evaluate.py": "519168b15411a1b2a771824a9ca3e563b8204bef3d7f512abe0f67650e0054fe",
+      "prepare.py": "3a0dcb196f0e50f6ffb21ed99bfa31bd8f485bbf09c532ad8210a7aee4904cc0",
+      "configs/study.json": "99ab3de33b8fda3e1328f3ec5a4b3e15465663cf0e50c98cd633be53ac0014ac",
+      "configs/split.json": "ba2768e72745d050db8e9aaed35545fe5f32d25e1370a429f9b16f303c994454",
+      "data/requests.tsv": "225371c3a4a123d5dbe2c73d921f9938f67de891bac33dcbad44d3f208704a18",
+      "protocol.md": "ff3f04573512bfc8c9daab785c46e75d055b512707c28d6a88941ca4073ef582"
+    }
+  },
+  "split": "test",
+  "metrics": {
+    "majority": {
+      "macro_f1": 0.1,
+      "recall": {
+        "access": 1.0,
+        "delivery": 0.0,
+        "invoice": 0.0,
+        "refund": 0.0
+      },
+      "accuracy": 0.25,
+      "brier": 0.75,
+      "confidence_gap": 0.0,
+      "errors": [
+        "c33-first",
+        "c33-followup",
+        "c43-first",
+        "c43-followup",
+        "c36-first",
+        "c36-followup",
+        "c48-first",
+        "c48-followup",
+        "c57-first",
+        "c57-followup",
+        "c60-first",
+        "c60-followup",
+        "c52-first",
+        "c52-followup",
+        "c50-first",
+        "c50-followup",
+        "c10-first",
+        "c10-followup",
+        "c02-first",
+        "c02-followup",
+        "c12-first",
+        "c12-followup",
+        "c13-first",
+        "c13-followup"
+      ],
+      "median_ms": 0.000793497747508809,
+      "peak_mib": 125.1640625
+    },
+    "tfidf": {
+      "macro_f1": 0.6642857142857143,
+      "recall": {
+        "access": 0.75,
+        "delivery": 0.75,
+        "invoice": 0.625,
+        "refund": 0.5
+      },
+      "accuracy": 0.65625,
+      "brier": 0.4937493096643017,
+      "confidence_gap": 0.1333748034925044,
+      "errors": [
+        "c25-first",
+        "c28-followup",
+        "c43-followup",
+        "c36-followup",
+        "c57-first",
+        "c52-followup",
+        "c50-first",
+        "c10-first",
+        "c12-followup",
+        "c13-first",
+        "c13-followup"
+      ],
+      "median_ms": 0.2371754999330733,
+      "peak_mib": 127.4453125
+    },
+    "modernbert": {
+      "macro_f1": 0.8466386554621849,
+      "recall": {
+        "access": 1.0,
+        "delivery": 0.875,
+        "invoice": 0.75,
+        "refund": 0.75
+      },
+      "accuracy": 0.84375,
+      "brier": 0.46039111110001707,
+      "confidence_gap": 0.39960018172860146,
+      "errors": [
+        "c43-followup",
+        "c60-first",
+        "c52-followup",
+        "c12-followup",
+        "c13-first"
+      ],
+      "median_ms": 20.324494000306004,
+      "peak_mib": 1420.42578125
+    },
+    "qwen": {
+      "macro_f1": 0.774176391204255,
+      "recall": {
+        "access": 0.875,
+        "delivery": 1.0,
+        "invoice": 0.5,
+        "refund": 0.75
+      },
+      "accuracy": 0.78125,
+      "brier": 0.4226565269117753,
+      "confidence_gap": 0.2537965513765812,
+      "errors": [
+        "c25-followup",
+        "c57-first",
+        "c60-first",
+        "c52-followup",
+        "c50-first",
+        "c12-followup",
+        "c13-first"
+      ],
+      "median_ms": 68.61859650052793,
+      "peak_mib": 4346.06640625
+    },
+    "lfm": {
+      "macro_f1": 0.7131944444444445,
+      "recall": {
+        "access": 0.875,
+        "delivery": 0.875,
+        "invoice": 0.5,
+        "refund": 0.625
+      },
+      "accuracy": 0.71875,
+      "brier": 0.3825944746762865,
+      "confidence_gap": 0.10517515242099762,
+      "errors": [
+        "c25-followup",
+        "c48-first",
+        "c57-first",
+        "c60-first",
+        "c52-followup",
+        "c50-first",
+        "c02-first",
+        "c13-first",
+        "c13-followup"
+      ],
+      "median_ms": 47.032147500431165,
+      "peak_mib": 2902.9375
+    }
+  },
+  "selected": "lfm",
+  "confirmed": false
+}
