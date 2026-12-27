@@ -14,6 +14,10 @@ python3 compare.py runs/first
 
 Open `runs/first/comparison.json`. Which customer did both methods get wrong? See [the walkthrough](projects/model-selection/README.md) for the answer and the optional Tuldok check.
 
+## Experimental Workshop
+
+[Follow six investigations](workshops/README.md) from the first guess to a test on fresh cases. Predict each result, inspect a miss and decide what you would change. Start with `python3 workshops/walk.py vision --pause`.
+
 ## Project index
 
 | Project | Available now |
