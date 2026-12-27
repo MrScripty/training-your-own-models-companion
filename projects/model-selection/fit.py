@@ -78,7 +78,7 @@ def train(rows, method, offline):
         encode = TfidfVectorizer().fit(texts).transform
     else:
         encode = frozen(method, offline)
-    head = LogisticRegression(C=STUDY["C"], max_iter=1000, tol=1e-7).fit(encode(texts), labels)
+    head = LogisticRegression(alpha=STUDY["alpha"], max_iter=1000, tol=1e-7).fit(encode(texts), labels)
     if tuple(head.classes_) != LABELS or max(head.n_iter_) >= head.max_iter:
         raise ValueError("incomplete label inventory or unconverged classifier")
     return lambda messages: head.predict_proba(encode(messages)), int(max(head.n_iter_))
