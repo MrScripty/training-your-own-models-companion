@@ -1,5 +1,8 @@
 [
  {"hypothesis": "The status adapter should keep the old form but struggle with an unrelated JSON contract.", "settings": {"steps": 0}},
  {"hypothesis": "Continue for one pass on returns only. Expect formatting to arrive before correct decisions.", "settings": {"steps": 16}},
- {"hypothesis": "After three passes expect better returns and a drop in old answers.", "settings": {"steps": 48}}
+ {"hypothesis": "After three passes expect better returns and a drop in old answers.", "settings": {"steps": 48}},
+ {"hypothesis": "One pass was perfect on validation. Try a quarter pass to find the first failure boundary.", "settings": {"steps": 4}},
+ {"hypothesis": "Half a pass may rescue the last formatting mistakes without repeating any new examples.", "settings": {"steps": 8}},
+ {"hypothesis": "Increase the rate fivefold at the one-pass budget. If competing updates erase the old skill, retention should fall.", "settings": {"steps": 16, "rate": 0.001}}
 ]
