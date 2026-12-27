@@ -6,5 +6,14 @@
     ],
     "recipes": "15c628c813278a729b9aa584bbe0a86b05d429e597e23d8420057a9345038432",
     "reason": "Select the 48-step update with fixed normalization. It ties 96 steps while costing fewer updates. Compare with a frozen head."
+  },
+  "distill": {
+    "rounds": [
+      1,
+      10,
+      11
+    ],
+    "recipes": "a94a6747330fed63f09947fac23da14b597d704d91f4b28f2a68492af5c821b9",
+    "reason": "The 896-label teacher leads imitation with fewer labels than the bigger teacher. Compare to the original student and direct access to the same extra labels. Only claim a benefit from imitation if it beats both by two points and loses on no seed."
   }
 }
