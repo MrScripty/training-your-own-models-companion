@@ -1,0 +1,43 @@
+{
+  "config": {
+    "customers_per_label": {
+      "test": 4,
+      "train": 9,
+      "validation": 3
+    },
+    "seed": 7341
+  },
+  "source_sha256": "225371c3a4a123d5dbe2c73d921f9938f67de891bac33dcbad44d3f208704a18",
+  "splits": {
+    "test": {
+      "customers": 16,
+      "messages": {
+        "access": 8,
+        "delivery": 8,
+        "invoice": 8,
+        "refund": 8
+      },
+      "sha256": "9686f8f98df6cacec2e1f83906f79cf5ca5423aaaa8a9aeaffeb601fc6054e84"
+    },
+    "train": {
+      "customers": 36,
+      "messages": {
+        "access": 18,
+        "delivery": 18,
+        "invoice": 18,
+        "refund": 18
+      },
+      "sha256": "09771614706df79173b3558889e1e927cbbe594063245bbd53ca534d63928194"
+    },
+    "validation": {
+      "customers": 12,
+      "messages": {
+        "access": 6,
+        "delivery": 6,
+        "invoice": 6,
+        "refund": 6
+      },
+      "sha256": "0e7f319d38fb491149160800f363159e7ec4e6096eef98378cf530b8aab1064c"
+    }
+  }
+}

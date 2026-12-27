@@ -1,0 +1,275 @@
+{
+  "split": "validation",
+  "identity": {
+    "manifest": "4395ced05f495a0dad97225938ed189405fcfe92d9e32fbd959e03e5b79a54ad",
+    "files": {
+      "fit.py": "92a7d8f606f7516c06e7e0b2cfba7e143e057083798bb9e604e0e81478971f04",
+      "evaluate.py": "519168b15411a1b2a771824a9ca3e563b8204bef3d7f512abe0f67650e0054fe",
+      "prepare.py": "3a0dcb196f0e50f6ffb21ed99bfa31bd8f485bbf09c532ad8210a7aee4904cc0",
+      "configs/study.json": "99ab3de33b8fda3e1328f3ec5a4b3e15465663cf0e50c98cd633be53ac0014ac",
+      "configs/split.json": "ba2768e72745d050db8e9aaed35545fe5f32d25e1370a429f9b16f303c994454",
+      "data/requests.tsv": "225371c3a4a123d5dbe2c73d921f9938f67de891bac33dcbad44d3f208704a18",
+      "protocol.md": "ff3f04573512bfc8c9daab785c46e75d055b512707c28d6a88941ca4073ef582"
+    }
+  },
+  "method": "majority",
+  "cases": [
+    {
+      "id": "c30-first",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.007278998964466155
+    },
+    {
+      "id": "c30-followup",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.003707002178998664
+    },
+    {
+      "id": "c31-first",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0018120008462574333
+    },
+    {
+      "id": "c31-followup",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0012700002116616815
+    },
+    {
+      "id": "c26-first",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0011459997040219605
+    },
+    {
+      "id": "c26-followup",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0009879986464511603
+    },
+    {
+      "id": "c46-first",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.002377000782871619
+    },
+    {
+      "id": "c46-followup",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.001047999830916524
+    },
+    {
+      "id": "c40-first",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0011890006135217845
+    },
+    {
+      "id": "c40-followup",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0008970018825493753
+    },
+    {
+      "id": "c39-first",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0008759998308960348
+    },
+    {
+      "id": "c39-followup",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0008510032785125077
+    },
+    {
+      "id": "c49-first",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.000876996637089178
+    },
+    {
+      "id": "c49-followup",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0008280003385152668
+    },
+    {
+      "id": "c61-first",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0008619972504675388
+    },
+    {
+      "id": "c61-followup",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0008120005077216774
+    },
+    {
+      "id": "c59-first",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0007599992386531085
+    },
+    {
+      "id": "c59-followup",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0007609996828250587
+    },
+    {
+      "id": "c08-first",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0008210008672904223
+    },
+    {
+      "id": "c08-followup",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0006840018613729626
+    },
+    {
+      "id": "c07-first",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0008200004231184721
+    },
+    {
+      "id": "c07-followup",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0007839989848434925
+    },
+    {
+      "id": "c06-first",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0007230009941849858
+    },
+    {
+      "id": "c06-followup",
+      "probabilities": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "ms": 0.0007239978003781289
+    }
+  ],
+  "labels": [
+    "access",
+    "delivery",
+    "invoice",
+    "refund"
+  ],
+  "head_iterations": 0,
+  "load_and_fit_s": 0.507359423001617,
+  "peak_mib": 125.484375,
+  "python": "3.14.7",
+  "system": "Linux",
+  "machine": "x86_64",
+  "packages": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.10.0"
+  }
+}
