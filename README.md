@@ -19,13 +19,17 @@ Open `runs/first/comparison.json`. Which customer did both methods get wrong? Se
 | Project | Available now |
 |---|---|
 | [Model selection](projects/model-selection/) | Five CPU methods, paired run evidence, tests and Tuldok baseline definitions |
-| [Language adaptation](projects/language-adaptation/) | Three-tokenizer audit, tests and Tuldok step |
-| [Vision transfer](projects/vision-transfer/) | Experiment brief |
-| [Multimodal training](projects/multimodal-training/) | Experiment brief |
-| [Retrieval](projects/retrieval/) | Experiment brief |
-| [Efficiency benchmarks](projects/efficiency-benchmarks/) | Experiment brief |
-| [Image generation](projects/image-generation/) | Experiment brief |
+| [Language adaptation](projects/language-adaptation/) | Three instruction families, fourteen evaluation panels per split and retention checks |
+| [Vision transfer](projects/vision-transfer/) | Matched frozen and tuned backbones on paired washer images |
+| [Multimodal training](projects/multimodal-training/) | Two adapter seeds with paired, absent and swapped pictures |
+| [Retrieval](projects/retrieval/) | Seven CPU rankings by query type and an exact code guard |
+| [Efficiency benchmarks](projects/efficiency-benchmarks/) | Qwen profiles, charged distillation costs and an optional Pumas serving check |
+| [Image generation](projects/image-generation/) | Two pinned recipes, shuffled sheet and individual reviewer marks |
 
-The [book expansion plan](https://github.com/bc-ai-ecosystem/training-your-own-models/blob/expansion/modern-models/plans/modern-models/plan.md) maps these projects to proposed lessons. Existing edition 2 examples remain in the [book repository](https://github.com/bc-ai-ecosystem/training-your-own-models/tree/edition-2/companion).
+Finish with the [independent project](docs/independent-project.md). Build the portable router, send it twenty new messages and record your release decision in a copy of the [worksheet](docs/decision-worksheet.md).
+
+Each project has its own dependencies, optional Tuldok definitions and saved cases. Start with the CPU replay commands in its README. Training a model is a separate choice. Use a fresh destination for each experiment and keep the original receipts intact. The machine used for the recorded fits had a shared 24 GB laptop GPU. Times include local conditions. The [experiment guide](docs/experiments.md) explains how to report another machine.
+
+The [book expansion plan](https://github.com/bc-ai-ecosystem/training-your-own-models/blob/expansion/modern-models/plans/modern-models/plan.md) maps these projects to the comparison chapters. Existing edition 2 examples remain in the [book repository](https://github.com/bc-ai-ecosystem/training-your-own-models/tree/main/companion).
 
 Read the [experiment guide](docs/experiments.md) before adding a comparison. The [Apache 2.0 license](LICENSE) covers this repository's original materials. Check separate terms before downloading or sharing external weights and data.
