@@ -1,0 +1,85 @@
+"""Recompute workshop outcomes from named cases. Only standard Python is needed."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+SEEDS = {"vision": [3, 11], "inspection": [7, 19], "routing": [0], "search": [0],
+         "language": [7, 19], "distill": [7, 19, 31]}
+
+
+def digest(value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True, allow_nan=False).encode()).hexdigest()
+
+
+def score(study, gold, answers):
+    if not gold or answers.keys() != gold.keys():
+        raise ValueError("missing or unexpected cases")
+    pairs = [(v, answers[k]) for k, v in gold.items()]
+    stats = dict(n=len(gold), right=sum(a == b for a, b in pairs))
+    if study in ("vision", "inspection"):
+        stats.update(false=sum(a == "intact" and b not in ("intact", "review") for a, b in pairs),
+                     miss=sum(a != "intact" and b == "intact" for a, b in pairs),
+                     review=sum(b == "review" for _, b in pairs))
+    return stats
+
+
+def validate(run, study, number, split, recipe, gold):
+    if (run["study"], run["number"], run["split"], run["recipe"]) != (study, number, split, recipe):
+        raise ValueError("wrong study, round, split or recipe")
+    if run["cases"] != digest(run["gold"]) or run["gold"] != gold:
+        raise ValueError("case manifest changed")
+    if [r["seed"] for r in run["predictions"]] != SEEDS[study]:
+        raise ValueError("unpaired seeds")
+    return [score(study, gold, r["answers"]) for r in run["predictions"]]
+
+
+def load(path):
+    def unique(items):
+        if len(dict(items)) != len(items):
+            raise ValueError("duplicate field or case ID")
+        return dict(items)
+    return json.loads(path.read_bytes(), object_pairs_hook=unique)
+
+
+def recipes(study):
+    return load(ROOT / "recipes" / f"{study}.json")
+
+
+def filename(root, study, number, split):
+    return root / study / f"{number:02}-{split}.json"
+
+
+def audit(root, study, numbers, split):
+    plan = recipes(study)
+    reference = None
+    results = {}
+    for n in numbers:
+        if n < 1 or n > len(plan):
+            raise ValueError("unknown trial")
+        record = load(filename(root, study, n, split))
+        if reference is None:
+            reference = record["gold"]
+        results[str(n)] = validate(record, study, n, split, plan[n-1], reference)
+    return results
+
+
+if __name__ == "__main__":
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument("study", choices=SEEDS)
+    cli.add_argument("--root", type=Path, default=ROOT / "records")
+    cli.add_argument("--round", type=int)
+    cli.add_argument("--final-test", action="store_true")
+    cli.add_argument("--out", type=Path)
+    args = cli.parse_args()
+    numbers = [args.round] if args.round else range(1, len(recipes(args.study))+1)
+    if args.final_test:
+        numbers = load(ROOT / "selection.json")[args.study]["rounds"]
+    report = audit(args.root, args.study, numbers, "test" if args.final_test else "validation")
+    for k, rows in report.items():
+        print(k, *rows)
+    if args.out:
+        with args.out.open("x") as stream:
+            json.dump(report, stream, indent=2)
+            stream.write("\n")

@@ -1,0 +1,5 @@
+[
+ {"hypothesis":"A frozen head should correctly classify three quarters of the new views.", "settings":{"tune":false}},
+ {"hypothesis":"Reproduce collapse on a fresh batch by allowing all MobileNet layers to update.", "settings":{"tune":true}},
+ {"hypothesis":"If updating weights alone caused the collapse, removing backbone gradients but keeping batch statistics live should rescue it.", "settings":{"tune":false,"statistics":true}}
+]

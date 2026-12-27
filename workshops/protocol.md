@@ -1,0 +1,5 @@
+# The first questions
+
+Use the companion at c29d047 as the source of the seven fixed projects. Keep their evidence untouched. All new data are original synthetic examples under the repository license. Use the same previously checked weight revisions and terms as the source projects. Each workshop owns fresh validation cases and a separate new test. Reuse validation cases to develop explanations. Freeze the recipes and the chosen pair in Git before running test. All limits apply to every seed. Prefer cheaper methods when they qualify. A failed confirmation stays failed until a new investigation has new data.
+
+* Vision. Give the head 192 training views from the earlier MobileNet experiment. Use 36 new objects per split, two views each. Require at least 90% correct views and at most two defective views passed as intact per seed. Change one part of the update policy before blaming the optimizer. Same seeds 3 and 11 for initialization and batch order. Report accuracy here, distinct from the earlier macro F1 comparison.

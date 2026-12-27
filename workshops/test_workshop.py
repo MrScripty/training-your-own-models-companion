@@ -1,0 +1,25 @@
+"""Replay is the public boundary shared by the book and the project commands."""
+import unittest
+
+from audit import score
+
+
+class Score(unittest.TestCase):
+    def test_cannot_hide_last_defect(self):
+        gold = {"a": "intact", "b": "chipped", "c": "scratched"}
+        answers = {"a": "chipped", "b": "chipped", "c": "intact"}
+        result = score("inspection", gold, answers)
+        self.assertEqual((result["right"], result["false"], result["miss"]), (1, 1, 1))
+        del answers["c"]
+        with self.assertRaises(ValueError):
+            score("inspection", gold, answers)
+
+    def test_refuse_different_gold_across_trials(self):
+        from audit import validate, digest
+        a = {"a": "intact"}
+        recipe = {"hypothesis": "test", "settings": {}}
+        run = dict(study="vision", split="validation", number=1, recipe=recipe,
+                   gold=a, cases=digest(a), predictions=[dict(seed=s, answers=a) for s in [3, 11]])
+        self.assertEqual(validate(run, "vision", 1, "validation", recipe, a)[0]["right"], 1)
+        with self.assertRaises(ValueError):
+            validate(run, "vision", 1, "validation", recipe, {"a": "chipped"})
