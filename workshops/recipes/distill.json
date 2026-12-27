@@ -1,0 +1,5 @@
+[
+ {"hypothesis": "The direct student should reach at least three quarters correct with 256 labels.", "settings": {"method": "direct"}},
+ {"hypothesis": "Teacher mistakes may hurt the student. Try hard imitation first and expect little gain.", "settings": {"method": "hard"}},
+ {"hypothesis": "Soft answers at temperature two may rescue close calls with the same examples and teacher.", "settings": {"method": "soft", "temperature": 2}}
+]
