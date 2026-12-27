@@ -1,0 +1,7 @@
+# What do extra labels buy?
+
+Before the first full comparison, fix the three checkpoints, two label budgets and two seeds in [study.json](configs/study.json). These are original generated washer images. All views of one object belong to the same split. Draw nested subsets of four or 32 objects per class from training only. Each has two views. Compare the same objects and batch order across methods for each seed.
+
+Take the center 224 pixels of each 256-pixel square. Both views retain the full rim because center displacement is at most 12 pixels and radius at most 94. Apply the pretrained channel normalization. Train a layer normalization and linear head either alone or with the backbone. Frozen batch normalization stays in evaluation mode. Give every fit 48 AdamW steps of eight images. The smaller subset gets 16 passes, the larger two. Report both seeds and their mean. Score the final step without tuning, then evaluate those exact weights once on held-out objects.
+
+Primary measure is macro F1 over views. Also count defective views predicted intact, and objects for which both views are classified correctly. Compare the frozen heads first. When a full update improves mean macro F1 by at least 0.05 on validation without increasing mean missed defects, check whether that same pair clears the same bars on test. Report reversals. These are teaching thresholds on synthetic images. They confer no inspection approval. Supervision, training images, architectures, initial features and scale differ, so the comparison cannot isolate pretraining type.
