@@ -1,0 +1,5 @@
+{
+  "steps": 72, "batch": 6, "rank": 8, "max_new_tokens": 64,
+  "rates": {"lora": 0.0002, "qlora": 0.0002, "full": 0.000005},
+  "seeds": [7, 19], "limit": 256
+}

@@ -1,0 +1,13 @@
+# Work order comparison
+
+Freeze this protocol before generating model answers. Use the three revisions in `configs/models.json` with their own chat templates and thinking disabled. Compare the untouched model and rank-eight LoRA on every linear layer except the output head. Keep steps, examples, ordering by seed and generation limits fixed across families. A common learning rate measures portability of a recipe. It cannot identify the best setting for a family.
+
+Use the two seeds, batch size and update count in `configs/study.json`. Each seed shuffles the training IDs in complete passes. Score validation once at the end. No tuning or early stopping. Save the trained checkpoint outside version control, then evaluate the same checkpoint on the test split in a separate invocation. A two-update smoke run is for debugging only. Never score it on test.
+
+Primary metric is exact note match after trimming outer whitespace. Report literal field matches, plan handling on uncertain requests, corrected results and the rate of numbers, names or weekdays absent from the reference. The last diagnostic recognizes digits and only the generator's names and days. A correct paraphrase can lose exact credit. Report every seed separately and the unweighted mean. Each test seed sees the same six jobs. Treat results as descriptive.
+
+Guardrails for a candidate on this exercise are at least 80% exact, at most 5% extra mentions and no more than one additional mistake on 12 fixed two-choice questions relative to the matching untouched base, in each seed. Compare the logits of A and B on the first generated token. These deliberately small regression probes are reused. They cannot establish general retention.
+
+For the efficiency extension, also use the Qwen checkpoint for full updates and NF4 QLoRA. Keep the same examples and thresholds. Compare the four-bit recipe against its own untouched four-bit baseline too. Measure synchronized optimizer-loop time including batch assembly, peak allocated GPU memory for training and for a separate inference process, and warmed single-message generation time. Report the hardware, token counts, precision and any fallback. Do not extrapolate the fastest run to other machines.
+
+Measure warmed solo response latency on every eighth case starting at the first (six requests), with a separate training example for warm-up. Then score the entire split in ordered batches of eight using greedy decoding. The latency pass is independent of the scored pass. Strip special tokens and outer whitespace. Count peak allocated memory over solo and batched generation before the unrelated probes. Storage for Qwen full training is FP32 with BF16 autocast and gradient checkpointing. Reload the full checkpoint in BF16 for generation.
