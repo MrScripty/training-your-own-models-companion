@@ -1,0 +1,35 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Validation predictions for majority",
+  "run": {
+    "command": [
+      "python",
+      "fit.py",
+      "{inputs.prepared}/split",
+      "majority",
+      "{output}",
+      "--offline"
+    ],
+    "inputs": {
+      "prepared": "steps/prepare"
+    },
+    "environment": "environments/classical",
+    "sources": [
+      "prepare.py",
+      "fit.py",
+      "evaluate.py",
+      "protocol.md",
+      "configs/split.json",
+      "configs/study.json",
+      "data/requests.tsv",
+      "requirements.txt"
+    ],
+    "outputs": {
+      "predictions": {
+        "path": "majority.json",
+        "role": "file"
+      }
+    }
+  }
+}

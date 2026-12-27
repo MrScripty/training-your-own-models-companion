@@ -1,0 +1,21 @@
+id	label	text
+n01	access	The login page forgets me between screens.
+n02	invoice	Can I have a tax receipt for last quarter?
+n03	refund	How long until the duplicate payment is reversed?
+n04	delivery	I moved yesterday and need the parcel redirected.
+n05	access	No code arrived after I tried to reset my password.
+n06	invoice	The billing address on my invoice needs correcting.
+n07	refund	The workshop was canceled. Please put the fee back on my card.
+n08	delivery	My tracking number has shown the same depot for a week.
+n09	access	Please unlock this account before our meeting.
+n10	invoice	Our accountant needs a PDF of the March bill.
+n11	refund	I want my money back for the broken vase.
+n12	delivery	The box went next door. Can the driver collect it?
+n13	access	Signing in with the new phone fails every time.
+n14	invoice	Please issue a separate receipt for each order.
+n15	refund	Can you return my deposit now that I handed in the keys?
+n16	delivery	Does the courier come on weekends?
+n17	review	What are the store hours?
+n18	review	My invoice is missing and my package is late.
+n19	review	Do any of your coats come in green?
+n20	review	Can I speak to someone about a job?

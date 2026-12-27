@@ -1,0 +1,31 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Audit seven help indexes",
+  "run": {
+    "environment": "environments/cpu",
+    "command": [
+      "python",
+      "evaluate.py",
+      "receipts",
+      "--out",
+      "{output}/scores.json"
+    ],
+    "sources": [
+      "evaluate.py",
+      "index.py",
+      "configs/models.json",
+      "data/articles.tsv",
+      "receipts/lexical/receipt.json",
+      "receipts/mini/receipt.json",
+      "receipts/bge/receipt.json",
+      "receipts/qwen/receipt.json"
+    ],
+    "outputs": {
+      "scores": {
+        "path": "scores.json",
+        "role": "file"
+      }
+    }
+  }
+}

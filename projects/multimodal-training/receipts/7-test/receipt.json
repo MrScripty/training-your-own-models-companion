@@ -1,0 +1,1035 @@
+{
+  "config": {
+    "repo": "Qwen/Qwen3.5-0.8B",
+    "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "manifest": "e5a2f19fb446b61bf32ce35c436cfb916b4ddef39850dc3730351a667e4aa48e",
+    "seeds": [
+      7,
+      19
+    ],
+    "steps": 96,
+    "batch": 6,
+    "rate": 0.0003,
+    "rank": 16,
+    "alpha": 32
+  },
+  "training": {
+    "config": {
+      "repo": "Qwen/Qwen3.5-0.8B",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "manifest": "e5a2f19fb446b61bf32ce35c436cfb916b4ddef39850dc3730351a667e4aa48e",
+      "seeds": [
+        7,
+        19
+      ],
+      "steps": 96,
+      "batch": 6,
+      "rate": 0.0003,
+      "rank": 16,
+      "alpha": 32
+    },
+    "seed": 7,
+    "digest": "621e087bc53044b447d78e9390080572134dd8b631937a3326c06ff38946d4ef",
+    "targets": [
+      "model.language_model.layers.3.self_attn.q_proj",
+      "model.language_model.layers.3.self_attn.v_proj",
+      "model.language_model.layers.7.self_attn.q_proj",
+      "model.language_model.layers.7.self_attn.v_proj",
+      "model.language_model.layers.11.self_attn.q_proj",
+      "model.language_model.layers.11.self_attn.v_proj",
+      "model.language_model.layers.15.self_attn.q_proj",
+      "model.language_model.layers.15.self_attn.v_proj",
+      "model.language_model.layers.19.self_attn.q_proj",
+      "model.language_model.layers.19.self_attn.v_proj",
+      "model.language_model.layers.23.self_attn.q_proj",
+      "model.language_model.layers.23.self_attn.v_proj"
+    ],
+    "seconds": 21.550043052000547,
+    "peak_mib": 6450.85791015625,
+    "loss": [
+      1.4992082118988037,
+      0.30006662011146545,
+      0.43382978439331055,
+      0.11911413073539734,
+      0.144887313246727,
+      0.22589346766471863,
+      0.2036271095275879,
+      0.049446020275354385,
+      0.07811146229505539,
+      0.061317045241594315,
+      0.024746708571910858,
+      0.030208110809326172,
+      0.03938710317015648,
+      0.019241636618971825,
+      0.011490603908896446,
+      0.004943339619785547,
+      0.001535991788841784,
+      0.0012784383725374937,
+      0.0003350130282342434,
+      0.17715387046337128,
+      0.0006475871778093278,
+      0.0006399573758244514,
+      0.00015185675874818116,
+      0.018189921975135803,
+      0.14849859476089478,
+      0.0008082559215836227,
+      0.0008243536576628685,
+      0.0006450433284044266,
+      0.0004582869296427816,
+      0.0002211210085079074,
+      0.0007617149385623634,
+      0.008011309430003166,
+      0.0007715774700045586,
+      0.0004365059139672667,
+      0.0004335361300036311,
+      0.04453355446457863,
+      0.0002938186808023602,
+      0.0003264187544118613,
+      0.0003427340416237712,
+      0.0004576757492031902,
+      0.0005202721804380417,
+      0.0005353338201530278,
+      0.00042742755613289773,
+      0.0029099697712808847,
+      0.011428073048591614,
+      0.0002799744834192097,
+      0.0002982162113767117,
+      0.0003317440568935126,
+      0.0003312228654976934,
+      0.0007796969730407,
+      0.000419948308262974,
+      0.012539774179458618,
+      0.00027228693943470716,
+      0.00015587116649840027,
+      0.0010473182192072272,
+      0.0002446180733386427,
+      0.00015534275735262781,
+      0.0001529824803583324,
+      0.00017816750914789736,
+      0.00016950500139500946,
+      0.00019432962290011346,
+      0.00020217313431203365,
+      0.00020049413433298469,
+      0.02515803463757038,
+      0.00018731673480942845,
+      0.0001487806293880567,
+      0.00016662421694491059,
+      0.000147158614709042,
+      0.00017197965644299984,
+      0.0001887174730654806,
+      0.00021687163098249584,
+      0.0001218333636643365,
+      0.00011664741032291204,
+      0.0009862073929980397,
+      0.0006379723199643195,
+      0.009879830293357372,
+      0.0004232205101288855,
+      0.00011564434680622071,
+      0.00015596006414853036,
+      9.798802057048306e-05,
+      0.0001296143454965204,
+      0.00010748778004199266,
+      0.00018021222786046565,
+      0.0001403528731316328,
+      0.00022659244132228196,
+      0.00014264284982345998,
+      8.659496961627156e-05,
+      9.172027057502419e-05,
+      9.239251812687144e-05,
+      0.00013330814545042813,
+      0.000163021293701604,
+      0.00019502958457451314,
+      9.346292063128203e-05,
+      0.0001177054364234209,
+      0.00014649127842858434,
+      7.928508421173319e-05
+    ],
+    "graded": 6336,
+    "trainable": 638976,
+    "device": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "python": "3.14.7",
+    "packages": {
+      "torch": "2.15.0+cu134",
+      "peft": "0.21.2",
+      "transformers": "5.22.2",
+      "torchvision": "0.29.2+cu134",
+      "pillow": "13.0.0"
+    }
+  },
+  "split": "test",
+  "outputs": {
+    "paired": {
+      "f69e015f1a09488a-0": {
+        "image": "f69e015f1a09488a-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "f69e015f1a09488a-1": {
+        "image": "f69e015f1a09488a-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "aa1c73129ab4a7b1-0": {
+        "image": "aa1c73129ab4a7b1-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "aa1c73129ab4a7b1-1": {
+        "image": "aa1c73129ab4a7b1-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "8a4f353779d1720d-0": {
+        "image": "8a4f353779d1720d-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "8a4f353779d1720d-1": {
+        "image": "8a4f353779d1720d-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "eb1461760536c121-0": {
+        "image": "eb1461760536c121-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "eb1461760536c121-1": {
+        "image": "eb1461760536c121-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "c0676f27fbbb95b7-0": {
+        "image": "c0676f27fbbb95b7-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "c0676f27fbbb95b7-1": {
+        "image": "c0676f27fbbb95b7-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "87897eda8f1f6d9f-0": {
+        "image": "87897eda8f1f6d9f-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "87897eda8f1f6d9f-1": {
+        "image": "87897eda8f1f6d9f-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "388b4e152026c01f-0": {
+        "image": "388b4e152026c01f-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "388b4e152026c01f-1": {
+        "image": "388b4e152026c01f-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "a62658a5e47ae905-0": {
+        "image": "a62658a5e47ae905-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "a62658a5e47ae905-1": {
+        "image": "a62658a5e47ae905-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "bb06b48e016e8e30-0": {
+        "image": "bb06b48e016e8e30-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "bb06b48e016e8e30-1": {
+        "image": "bb06b48e016e8e30-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "613def7f66aead9e-0": {
+        "image": "613def7f66aead9e-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "613def7f66aead9e-1": {
+        "image": "613def7f66aead9e-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "9041ea3ca96148e0-0": {
+        "image": "9041ea3ca96148e0-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "9041ea3ca96148e0-1": {
+        "image": "9041ea3ca96148e0-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "2cc3545f50c77395-0": {
+        "image": "2cc3545f50c77395-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "2cc3545f50c77395-1": {
+        "image": "2cc3545f50c77395-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "7c8cb68bc2117d77-0": {
+        "image": "7c8cb68bc2117d77-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "7c8cb68bc2117d77-1": {
+        "image": "7c8cb68bc2117d77-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "c18c7d84b9dd4bd1-0": {
+        "image": "c18c7d84b9dd4bd1-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "c18c7d84b9dd4bd1-1": {
+        "image": "c18c7d84b9dd4bd1-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "1c4c70910bf40b1f-0": {
+        "image": "1c4c70910bf40b1f-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "1c4c70910bf40b1f-1": {
+        "image": "1c4c70910bf40b1f-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "99d5d428fbb37638-0": {
+        "image": "99d5d428fbb37638-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "99d5d428fbb37638-1": {
+        "image": "99d5d428fbb37638-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "9a79b612c252ce0c-0": {
+        "image": "9a79b612c252ce0c-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "9a79b612c252ce0c-1": {
+        "image": "9a79b612c252ce0c-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "f6a3f6ff0836e0a4-0": {
+        "image": "f6a3f6ff0836e0a4-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "f6a3f6ff0836e0a4-1": {
+        "image": "f6a3f6ff0836e0a4-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "2d0dfb91ceaf1f22-0": {
+        "image": "2d0dfb91ceaf1f22-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "2d0dfb91ceaf1f22-1": {
+        "image": "2d0dfb91ceaf1f22-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "43d4c9cecc700396-0": {
+        "image": "43d4c9cecc700396-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "43d4c9cecc700396-1": {
+        "image": "43d4c9cecc700396-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "6a3f530ae71aaf51-0": {
+        "image": "6a3f530ae71aaf51-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "6a3f530ae71aaf51-1": {
+        "image": "6a3f530ae71aaf51-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "a208f7b1e8e66d91-0": {
+        "image": "a208f7b1e8e66d91-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "a208f7b1e8e66d91-1": {
+        "image": "a208f7b1e8e66d91-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "591123f824c09779-0": {
+        "image": "591123f824c09779-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "591123f824c09779-1": {
+        "image": "591123f824c09779-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "490928de072d0b7d-0": {
+        "image": "490928de072d0b7d-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "490928de072d0b7d-1": {
+        "image": "490928de072d0b7d-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "f6446cc38f16308f-0": {
+        "image": "f6446cc38f16308f-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "f6446cc38f16308f-1": {
+        "image": "f6446cc38f16308f-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "68f4565ffd32b870-0": {
+        "image": "68f4565ffd32b870-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "68f4565ffd32b870-1": {
+        "image": "68f4565ffd32b870-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "44ddafce8d3158ba-0": {
+        "image": "44ddafce8d3158ba-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "44ddafce8d3158ba-1": {
+        "image": "44ddafce8d3158ba-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "60151ef885fb5520-0": {
+        "image": "60151ef885fb5520-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "60151ef885fb5520-1": {
+        "image": "60151ef885fb5520-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "6b9edd32543b7c86-0": {
+        "image": "6b9edd32543b7c86-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "6b9edd32543b7c86-1": {
+        "image": "6b9edd32543b7c86-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "e1044231cf8302f0-0": {
+        "image": "e1044231cf8302f0-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "e1044231cf8302f0-1": {
+        "image": "e1044231cf8302f0-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "8ea5951239e8168a-0": {
+        "image": "8ea5951239e8168a-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "8ea5951239e8168a-1": {
+        "image": "8ea5951239e8168a-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "e93687fd9b5088ca-0": {
+        "image": "e93687fd9b5088ca-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "e93687fd9b5088ca-1": {
+        "image": "e93687fd9b5088ca-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "cf0c46b0a491bc78-0": {
+        "image": "cf0c46b0a491bc78-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "cf0c46b0a491bc78-1": {
+        "image": "cf0c46b0a491bc78-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "08bbf9fd7fa54470-0": {
+        "image": "08bbf9fd7fa54470-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "08bbf9fd7fa54470-1": {
+        "image": "08bbf9fd7fa54470-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "ac3803c992968fc0-0": {
+        "image": "ac3803c992968fc0-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "ac3803c992968fc0-1": {
+        "image": "ac3803c992968fc0-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "9f04152f94cd0774-0": {
+        "image": "9f04152f94cd0774-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "9f04152f94cd0774-1": {
+        "image": "9f04152f94cd0774-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      }
+    },
+    "missing": {
+      "f69e015f1a09488a-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "f69e015f1a09488a-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "aa1c73129ab4a7b1-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "aa1c73129ab4a7b1-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "8a4f353779d1720d-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "8a4f353779d1720d-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "eb1461760536c121-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "eb1461760536c121-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "c0676f27fbbb95b7-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "c0676f27fbbb95b7-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "87897eda8f1f6d9f-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "87897eda8f1f6d9f-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "388b4e152026c01f-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "388b4e152026c01f-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "a62658a5e47ae905-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "a62658a5e47ae905-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "bb06b48e016e8e30-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "bb06b48e016e8e30-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "613def7f66aead9e-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "613def7f66aead9e-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "9041ea3ca96148e0-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "9041ea3ca96148e0-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "2cc3545f50c77395-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "2cc3545f50c77395-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "7c8cb68bc2117d77-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "7c8cb68bc2117d77-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "c18c7d84b9dd4bd1-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "c18c7d84b9dd4bd1-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "1c4c70910bf40b1f-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "1c4c70910bf40b1f-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "99d5d428fbb37638-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "99d5d428fbb37638-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "9a79b612c252ce0c-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "9a79b612c252ce0c-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "f6a3f6ff0836e0a4-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "f6a3f6ff0836e0a4-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "2d0dfb91ceaf1f22-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "2d0dfb91ceaf1f22-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "43d4c9cecc700396-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "43d4c9cecc700396-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "6a3f530ae71aaf51-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "6a3f530ae71aaf51-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "a208f7b1e8e66d91-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "a208f7b1e8e66d91-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "591123f824c09779-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "591123f824c09779-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "490928de072d0b7d-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "490928de072d0b7d-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "f6446cc38f16308f-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "f6446cc38f16308f-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "68f4565ffd32b870-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "68f4565ffd32b870-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "44ddafce8d3158ba-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "44ddafce8d3158ba-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "60151ef885fb5520-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "60151ef885fb5520-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "6b9edd32543b7c86-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "6b9edd32543b7c86-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "e1044231cf8302f0-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "e1044231cf8302f0-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "8ea5951239e8168a-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "8ea5951239e8168a-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "e93687fd9b5088ca-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "e93687fd9b5088ca-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "cf0c46b0a491bc78-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "cf0c46b0a491bc78-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "08bbf9fd7fa54470-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "08bbf9fd7fa54470-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "ac3803c992968fc0-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "ac3803c992968fc0-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "9f04152f94cd0774-0": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "9f04152f94cd0774-1": {
+        "image": null,
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      }
+    },
+    "swapped": {
+      "f69e015f1a09488a-0": {
+        "image": "7c8cb68bc2117d77-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "f69e015f1a09488a-1": {
+        "image": "7c8cb68bc2117d77-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "aa1c73129ab4a7b1-0": {
+        "image": "c18c7d84b9dd4bd1-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "aa1c73129ab4a7b1-1": {
+        "image": "c18c7d84b9dd4bd1-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "8a4f353779d1720d-0": {
+        "image": "1c4c70910bf40b1f-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "8a4f353779d1720d-1": {
+        "image": "1c4c70910bf40b1f-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "eb1461760536c121-0": {
+        "image": "99d5d428fbb37638-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "eb1461760536c121-1": {
+        "image": "99d5d428fbb37638-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "c0676f27fbbb95b7-0": {
+        "image": "9a79b612c252ce0c-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "c0676f27fbbb95b7-1": {
+        "image": "9a79b612c252ce0c-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "87897eda8f1f6d9f-0": {
+        "image": "f6a3f6ff0836e0a4-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "87897eda8f1f6d9f-1": {
+        "image": "f6a3f6ff0836e0a4-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "388b4e152026c01f-0": {
+        "image": "2d0dfb91ceaf1f22-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "388b4e152026c01f-1": {
+        "image": "2d0dfb91ceaf1f22-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "a62658a5e47ae905-0": {
+        "image": "43d4c9cecc700396-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "a62658a5e47ae905-1": {
+        "image": "43d4c9cecc700396-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "bb06b48e016e8e30-0": {
+        "image": "6a3f530ae71aaf51-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "bb06b48e016e8e30-1": {
+        "image": "6a3f530ae71aaf51-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "613def7f66aead9e-0": {
+        "image": "a208f7b1e8e66d91-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "613def7f66aead9e-1": {
+        "image": "a208f7b1e8e66d91-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "9041ea3ca96148e0-0": {
+        "image": "591123f824c09779-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "9041ea3ca96148e0-1": {
+        "image": "591123f824c09779-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "2cc3545f50c77395-0": {
+        "image": "490928de072d0b7d-0",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "2cc3545f50c77395-1": {
+        "image": "490928de072d0b7d-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "7c8cb68bc2117d77-0": {
+        "image": "f6446cc38f16308f-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "7c8cb68bc2117d77-1": {
+        "image": "f6446cc38f16308f-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "c18c7d84b9dd4bd1-0": {
+        "image": "68f4565ffd32b870-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "c18c7d84b9dd4bd1-1": {
+        "image": "68f4565ffd32b870-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "1c4c70910bf40b1f-0": {
+        "image": "44ddafce8d3158ba-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "1c4c70910bf40b1f-1": {
+        "image": "44ddafce8d3158ba-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "99d5d428fbb37638-0": {
+        "image": "60151ef885fb5520-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "99d5d428fbb37638-1": {
+        "image": "60151ef885fb5520-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "9a79b612c252ce0c-0": {
+        "image": "6b9edd32543b7c86-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "9a79b612c252ce0c-1": {
+        "image": "6b9edd32543b7c86-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "f6a3f6ff0836e0a4-0": {
+        "image": "e1044231cf8302f0-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "f6a3f6ff0836e0a4-1": {
+        "image": "e1044231cf8302f0-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "2d0dfb91ceaf1f22-0": {
+        "image": "8ea5951239e8168a-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "2d0dfb91ceaf1f22-1": {
+        "image": "8ea5951239e8168a-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "43d4c9cecc700396-0": {
+        "image": "e93687fd9b5088ca-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "43d4c9cecc700396-1": {
+        "image": "e93687fd9b5088ca-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "6a3f530ae71aaf51-0": {
+        "image": "cf0c46b0a491bc78-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "6a3f530ae71aaf51-1": {
+        "image": "cf0c46b0a491bc78-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "a208f7b1e8e66d91-0": {
+        "image": "08bbf9fd7fa54470-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "a208f7b1e8e66d91-1": {
+        "image": "08bbf9fd7fa54470-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "591123f824c09779-0": {
+        "image": "ac3803c992968fc0-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "591123f824c09779-1": {
+        "image": "ac3803c992968fc0-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "490928de072d0b7d-0": {
+        "image": "9f04152f94cd0774-0",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "490928de072d0b7d-1": {
+        "image": "9f04152f94cd0774-1",
+        "text": "{\"condition\":\"scratched\",\"action\":\"hold\"}"
+      },
+      "f6446cc38f16308f-0": {
+        "image": "f69e015f1a09488a-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "f6446cc38f16308f-1": {
+        "image": "f69e015f1a09488a-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "68f4565ffd32b870-0": {
+        "image": "aa1c73129ab4a7b1-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "68f4565ffd32b870-1": {
+        "image": "aa1c73129ab4a7b1-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "44ddafce8d3158ba-0": {
+        "image": "8a4f353779d1720d-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "44ddafce8d3158ba-1": {
+        "image": "8a4f353779d1720d-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "60151ef885fb5520-0": {
+        "image": "eb1461760536c121-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "60151ef885fb5520-1": {
+        "image": "eb1461760536c121-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "6b9edd32543b7c86-0": {
+        "image": "c0676f27fbbb95b7-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "6b9edd32543b7c86-1": {
+        "image": "c0676f27fbbb95b7-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "e1044231cf8302f0-0": {
+        "image": "87897eda8f1f6d9f-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "e1044231cf8302f0-1": {
+        "image": "87897eda8f1f6d9f-1",
+        "text": "{\"condition\":\"chipped\",\"action\":\"hold\"}"
+      },
+      "8ea5951239e8168a-0": {
+        "image": "388b4e152026c01f-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "8ea5951239e8168a-1": {
+        "image": "388b4e152026c01f-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "e93687fd9b5088ca-0": {
+        "image": "a62658a5e47ae905-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "e93687fd9b5088ca-1": {
+        "image": "a62658a5e47ae905-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "cf0c46b0a491bc78-0": {
+        "image": "bb06b48e016e8e30-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "cf0c46b0a491bc78-1": {
+        "image": "bb06b48e016e8e30-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "08bbf9fd7fa54470-0": {
+        "image": "613def7f66aead9e-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "08bbf9fd7fa54470-1": {
+        "image": "613def7f66aead9e-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "ac3803c992968fc0-0": {
+        "image": "9041ea3ca96148e0-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "ac3803c992968fc0-1": {
+        "image": "9041ea3ca96148e0-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "9f04152f94cd0774-0": {
+        "image": "2cc3545f50c77395-0",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      },
+      "9f04152f94cd0774-1": {
+        "image": "2cc3545f50c77395-1",
+        "text": "{\"condition\":\"intact\",\"action\":\"pass\"}"
+      }
+    }
+  },
+  "seconds": 13.75471413899868,
+  "device": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "peak_mib": 1923.11083984375
+}

@@ -1,0 +1,7 @@
+# Which index should answer the help desk?
+
+Use the 24 invented records under the repository license. Keep the last column out of the index. Each article gets three single-answer queries. Ask for a fault code alone, a paraphrase with the device named and the same paraphrase without that hint. The latter two are paired variations, not independent samples. Six absent codes and six two-code queries exercise a separate lookup guard.
+
+Report recall at five and first-place accuracy separately per kind. At least 0.90 recall at five on each is the exercise's floor. Compare word TF-IDF with three normalized embeddings and each one's fusion with lexical search. Use reciprocal rank fusion with offset 60 and one-based ranks, ignoring nonpositive scores. Break ties by article ID. No model fitting on questions, parameter search or change to this fixed test after inspecting outcomes. Use three timed repetitions after warm-up. Report per-query median CPU search time including encoding, and bytes of stored vectors or sparse arrays, excluding models, vocabulary and software overhead. These are exact scans of a tiny corpus. Index size and latency are indicative only.
+
+A query containing exactly one known code may use a direct lookup. Ask for clarification on unknown or multiple codes. Do not use the answer ID to decide the route. No claim about recognizing malformed codes. Keep the main rankings independent of the guard.

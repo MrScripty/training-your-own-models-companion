@@ -1,0 +1,8 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "environment",
+  "title": "CPU logistic regression",
+  "python": "3.14",
+  "device": "cpu",
+  "packages": {"numpy": "2.5.4", "scipy": "1.18.1", "scikit-learn": "1.10.0"}
+}

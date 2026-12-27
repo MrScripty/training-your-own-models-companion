@@ -1,0 +1,10 @@
+{
+  "models": {
+    "mobile": ["torchvision/mobilenet_v3_small", "IMAGENET1K_V1"],
+    "dino": ["facebook/dinov2-small", "ed25f3a31f01632728cabb09d1542f84ab7b0056"],
+    "vit": ["google/vit-base-patch16-224", "3f49326eb077187dfe1c2a2bb15fbd74e6ab91e3"]
+  },
+  "objects_per_class": {"train": 32, "validation": 8, "test": 12},
+  "views": 2, "budgets": [4, 32], "seeds": [3, 11],
+  "steps": 48, "batch": 8, "head_lr": 0.003, "backbone_lr": 0.00003
+}

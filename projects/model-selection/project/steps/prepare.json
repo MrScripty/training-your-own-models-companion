@@ -1,0 +1,16 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Assign whole customers to fixed splits",
+  "run": {
+    "environment": "environments/cpu",
+    "command": ["python", "prepare.py", "{output}/split"],
+    "sources": ["prepare.py", "data/requests.tsv", "configs/split.json"],
+    "outputs": {
+      "manifest": {"path": "split/manifest.json", "role": "file"},
+      "train": {"path": "split/train.jsonl", "role": "file"},
+      "validation": {"path": "split/validation.jsonl", "role": "file"},
+      "test": {"path": "split/test.jsonl", "role": "file"}
+    }
+  }
+}

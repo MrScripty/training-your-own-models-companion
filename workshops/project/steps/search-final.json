@@ -1,0 +1,35 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Search final",
+  "run": {
+    "environment": "environments/cpu",
+    "command": [
+      "python",
+      "walk.py",
+      "search",
+      "--final-test",
+      "--out",
+      "{output}/decision.json"
+    ],
+    "sources": [
+      "audit.py",
+      "notes/search.json",
+      "recipes/search.json",
+      "records/search/01-test.json",
+      "records/search/01-validation.json",
+      "records/search/08-test.json",
+      "records/search/08-validation.json",
+      "records/search/09-test.json",
+      "records/search/09-validation.json",
+      "selection.json",
+      "walk.py"
+    ],
+    "outputs": {
+      "decision": {
+        "path": "decision.json",
+        "role": "file"
+      }
+    }
+  }
+}

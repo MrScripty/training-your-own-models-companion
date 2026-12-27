@@ -1,0 +1,325 @@
+{
+ "bytes": 9749,
+ "sha256": "6fa455016a55dd120017db11b98390d1eb794cdd5710cbad4c8dd20f2e599169",
+ "threshold": 0.6,
+ "cases": [
+  {
+   "customer": "c30",
+   "id": "c30-first",
+   "label": "access",
+   "text": "The verification text comes after the code expires.",
+   "desk": "review",
+   "probabilities": [
+    0.12380004752177391,
+    0.46619844196409677,
+    0.08458432648221179,
+    0.32541718403191744
+   ]
+  },
+  {
+   "customer": "c30",
+   "id": "c30-followup",
+   "label": "access",
+   "text": "Can I receive my login code by voice?",
+   "desk": "access",
+   "probabilities": [
+    0.7845936943546811,
+    0.10336800849156758,
+    0.0770654405763693,
+    0.034972856577382
+   ]
+  },
+  {
+   "customer": "c31",
+   "id": "c31-first",
+   "label": "access",
+   "text": "I want to revoke login access for a stolen tablet.",
+   "desk": "review",
+   "probabilities": [
+    0.4171549888387721,
+    0.2050796049792432,
+    0.21476146209614053,
+    0.16300394408584418
+   ]
+  },
+  {
+   "customer": "c31",
+   "id": "c31-followup",
+   "label": "access",
+   "text": "How can I sign out just that missing device?",
+   "desk": "review",
+   "probabilities": [
+    0.4828527175847887,
+    0.17882649481366125,
+    0.16271267077916893,
+    0.17560811682238114
+   ]
+  },
+  {
+   "customer": "c26",
+   "id": "c26-first",
+   "label": "access",
+   "text": "My fingerprint stopped working in the app.",
+   "desk": "access",
+   "probabilities": [
+    0.774070710167588,
+    0.06015601061635357,
+    0.08907143154940991,
+    0.07670184766664857
+   ]
+  },
+  {
+   "customer": "c26",
+   "id": "c26-followup",
+   "label": "access",
+   "text": "Can I get in with a PIN instead of biometrics?",
+   "desk": "review",
+   "probabilities": [
+    0.3254214045085642,
+    0.12043247416666142,
+    0.39991598505668424,
+    0.15423013626809023
+   ]
+  },
+  {
+   "customer": "c46",
+   "id": "c46-first",
+   "label": "delivery",
+   "text": "Will the order get here by Friday?",
+   "desk": "review",
+   "probabilities": [
+    0.14524111454623798,
+    0.4362959733124218,
+    0.280505388085652,
+    0.13795752405568823
+   ]
+  },
+  {
+   "customer": "c46",
+   "id": "c46-followup",
+   "label": "delivery",
+   "text": "What is the estimated arrival date?",
+   "desk": "review",
+   "probabilities": [
+    0.07516775312771479,
+    0.5703607208614231,
+    0.06060525149150408,
+    0.2938662745193581
+   ]
+  },
+  {
+   "customer": "c40",
+   "id": "c40-first",
+   "label": "delivery",
+   "text": "I want to collect my parcel at a locker.",
+   "desk": "review",
+   "probabilities": [
+    0.17974286548657986,
+    0.5881252682507195,
+    0.11251537057787034,
+    0.1196164956848303
+   ]
+  },
+  {
+   "customer": "c40",
+   "id": "c40-followup",
+   "label": "delivery",
+   "text": "Can the driver divert my box to a pickup point?",
+   "desk": "delivery",
+   "probabilities": [
+    0.12928468867397552,
+    0.6590023631126233,
+    0.11549407424023747,
+    0.09621887397316362
+   ]
+  },
+  {
+   "customer": "c39",
+   "id": "c39-first",
+   "label": "delivery",
+   "text": "My tracking number says invalid.",
+   "desk": "review",
+   "probabilities": [
+    0.29674114559331694,
+    0.5658944542979156,
+    0.07232021566089526,
+    0.06504418444787222
+   ]
+  },
+  {
+   "customer": "c39",
+   "id": "c39-followup",
+   "label": "delivery",
+   "text": "Which carrier has my order?",
+   "desk": "review",
+   "probabilities": [
+    0.26638352983647867,
+    0.49916137474971367,
+    0.12773335132598698,
+    0.10672174408782074
+   ]
+  },
+  {
+   "customer": "c49",
+   "id": "c49-first",
+   "label": "invoice",
+   "text": "Please email a copy of my invoice.",
+   "desk": "invoice",
+   "probabilities": [
+    0.077139397507777,
+    0.04493593285726165,
+    0.8083678345410303,
+    0.06955683509393111
+   ]
+  },
+  {
+   "customer": "c49",
+   "id": "c49-followup",
+   "label": "invoice",
+   "text": "I need a duplicate bill for accounting.",
+   "desk": "invoice",
+   "probabilities": [
+    0.02080874135277182,
+    0.025036295861822936,
+    0.9039629087330849,
+    0.050192054052320294
+   ]
+  },
+  {
+   "customer": "c61",
+   "id": "c61-first",
+   "label": "invoice",
+   "text": "Can you include my purchase order number on the bill?",
+   "desk": "review",
+   "probabilities": [
+    0.11731965682983322,
+    0.5109255408220377,
+    0.2522595348107479,
+    0.11949526753738118
+   ]
+  },
+  {
+   "customer": "c61",
+   "id": "c61-followup",
+   "label": "invoice",
+   "text": "The invoice needs our internal reference.",
+   "desk": "invoice",
+   "probabilities": [
+    0.023303608392888493,
+    0.09026348967314796,
+    0.821434863198576,
+    0.06499803873538766
+   ]
+  },
+  {
+   "customer": "c59",
+   "id": "c59-first",
+   "label": "invoice",
+   "text": "My accountant needs proof that the balance was paid.",
+   "desk": "refund",
+   "probabilities": [
+    0.1262933252271027,
+    0.09632452008262045,
+    0.17012972993911885,
+    0.6072524247511579
+   ]
+  },
+  {
+   "customer": "c59",
+   "id": "c59-followup",
+   "label": "invoice",
+   "text": "Can you mark the bill as settled?",
+   "desk": "invoice",
+   "probabilities": [
+    0.07305600445048055,
+    0.16445806389165993,
+    0.627716047749851,
+    0.1347698839080085
+   ]
+  },
+  {
+   "customer": "c08",
+   "id": "c08-first",
+   "label": "refund",
+   "text": "The hotel released my deposit but it isn't in my bank.",
+   "desk": "access",
+   "probabilities": [
+    0.7242486463983344,
+    0.07531883847701645,
+    0.06688551495188368,
+    0.13354700017276552
+   ]
+  },
+  {
+   "customer": "c08",
+   "id": "c08-followup",
+   "label": "refund",
+   "text": "Where did the security deposit go after checkout?",
+   "desk": "refund",
+   "probabilities": [
+    0.1156055552938026,
+    0.12708945453840648,
+    0.14660993855116197,
+    0.610695051616629
+   ]
+  },
+  {
+   "customer": "c07",
+   "id": "c07-first",
+   "label": "refund",
+   "text": "Can you undo the automatic renewal charge?",
+   "desk": "review",
+   "probabilities": [
+    0.10668308137808497,
+    0.28318696629029083,
+    0.3843329671486514,
+    0.22579698518297292
+   ]
+  },
+  {
+   "customer": "c07",
+   "id": "c07-followup",
+   "label": "refund",
+   "text": "I forgot to cancel and want the annual fee back.",
+   "desk": "refund",
+   "probabilities": [
+    0.177068154491712,
+    0.14686622134300684,
+    0.06438382501542772,
+    0.6116817991498534
+   ]
+  },
+  {
+   "customer": "c06",
+   "id": "c06-first",
+   "label": "refund",
+   "text": "The replacement cracked too. I want my money back.",
+   "desk": "review",
+   "probabilities": [
+    0.19935316034924905,
+    0.15676918634605844,
+    0.09315975488675686,
+    0.5507178984179357
+   ]
+  },
+  {
+   "customer": "c06",
+   "id": "c06-followup",
+   "label": "refund",
+   "text": "No more exchanges please. Just refund me.",
+   "desk": "refund",
+   "probabilities": [
+    0.08978606350149182,
+    0.061139788661144306,
+    0.12712941033632488,
+    0.721944737501039
+   ]
+  }
+ ],
+ "validation": {
+  "total": 24,
+  "suggested": 12,
+  "correct": 10,
+  "unsafe": 0
+ }
+}

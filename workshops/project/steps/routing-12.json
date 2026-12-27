@@ -1,0 +1,32 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Routing 12",
+  "run": {
+    "environment": "environments/cpu",
+    "command": [
+      "python",
+      "walk.py",
+      "routing",
+      "--round",
+      "12",
+      "--out",
+      "{output}/decision.json"
+    ],
+    "sources": [
+      "audit.py",
+      "notes/routing.json",
+      "recipes/routing.json",
+      "records/routing/01-validation.json",
+      "records/routing/12-validation.json",
+      "selection.json",
+      "walk.py"
+    ],
+    "outputs": {
+      "decision": {
+        "path": "decision.json",
+        "role": "file"
+      }
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "seed": 791,
+  "train": ["Sign painting", "Badge sorting", "Ribbon packing", "Bottle washing", "Valve inspection", "Postcard printing", "Linen delivery", "File transfer", "Receipt scanning", "Sticker cutting", "Glass cleaning", "Cable testing", "Folder labeling", "Paper trimming", "Book binding", "Board polishing", "Table assembly", "Tray drying"],
+  "validation": ["Shirt folding", "Lamp rewiring", "Canvas stretching", "Banner mounting", "Basket weaving", "Watch servicing"],
+  "test": ["Poster framing", "Mirror hanging", "Bag sewing", "Shelf sanding", "Tile stacking", "Chair repair"]
+}

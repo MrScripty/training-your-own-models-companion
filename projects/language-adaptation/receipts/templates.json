@@ -1,0 +1,116 @@
+{
+  "transformers": "5.22.2",
+  "limit": 256,
+  "models": {
+    "qwen": {
+      "checkpoint": "Qwen/Qwen3-0.6B",
+      "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+      "stop": 151645,
+      "rows": [
+        {
+          "case": "correction",
+          "prompt": 98,
+          "graded": 28,
+          "total": 126,
+          "ids_sha256": "cc8c580d1ae7dc1ac74c7bafd14d16fbdbe744bf0a36c46746c8ab2b8fa92ea1"
+        },
+        {
+          "case": "blocked",
+          "prompt": 87,
+          "graded": 17,
+          "total": 104,
+          "ids_sha256": "c44648943c59b0d07964180baf232bebb4738dbbb7e703eb2aa7ee807e285f02"
+        },
+        {
+          "case": "uncertain",
+          "prompt": 87,
+          "graded": 21,
+          "total": 108,
+          "ids_sha256": "cc01d5db268632460084d7ed5a4fc9bab0796c1704d3b678ebfa918029101239"
+        },
+        {
+          "case": "undated",
+          "prompt": 95,
+          "graded": 31,
+          "total": 126,
+          "ids_sha256": "13cb7877eeb25df9b10f0098596bb3f6b4844ab52cd9bca53aaaac6929b15621"
+        }
+      ]
+    },
+    "lfm": {
+      "checkpoint": "LiquidAI/LFM2-350M",
+      "revision": "f37d3f5c8c5484bc01dad379a595cf4c68c4e70e",
+      "stop": 7,
+      "rows": [
+        {
+          "case": "correction",
+          "prompt": 98,
+          "graded": 28,
+          "total": 126,
+          "ids_sha256": "d4f47cb41590a54ac2b45e22ee9671ef2c9e945d531e9b234dbee3dd4f8d4eb8"
+        },
+        {
+          "case": "blocked",
+          "prompt": 87,
+          "graded": 18,
+          "total": 105,
+          "ids_sha256": "f0a6f704dd211fb56a2d4afe53d9c0e2464ae8e9868ef35a84220a8fc9a4706b"
+        },
+        {
+          "case": "uncertain",
+          "prompt": 86,
+          "graded": 20,
+          "total": 106,
+          "ids_sha256": "580610aee87cf557c85b6b08f968f994d3bb47e8a2904005d975759eda57b3a6"
+        },
+        {
+          "case": "undated",
+          "prompt": 94,
+          "graded": 31,
+          "total": 125,
+          "ids_sha256": "f17b05d3f9c320613257dadce06d0c45b888bc4688fef41d0ae71e4d3b7308ce"
+        }
+      ]
+    },
+    "smol": {
+      "checkpoint": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+      "stop": 2,
+      "rows": [
+        {
+          "case": "correction",
+          "prompt": 123,
+          "graded": 29,
+          "total": 152,
+          "ids_sha256": "630093d118aa98c5512daa286ef889995e903dac6cabd479ba0b16adb6ee232e"
+        },
+        {
+          "case": "blocked",
+          "prompt": 111,
+          "graded": 18,
+          "total": 129,
+          "ids_sha256": "324e54388b0f83fbf2b1022d2a960dcf87716da8154cb9ff33826598fc3603c5"
+        },
+        {
+          "case": "uncertain",
+          "prompt": 109,
+          "graded": 21,
+          "total": 130,
+          "ids_sha256": "44c76612eaf7b33d8f817ab62cb9b417f21157cdcd2ec52071bf5cc28950105a"
+        },
+        {
+          "case": "undated",
+          "prompt": 117,
+          "graded": 31,
+          "total": 148,
+          "ids_sha256": "c11bebd5302c9a78316813f1130ee8ea39ec3abe480283753ec11db9c42a0cd1"
+        }
+      ]
+    }
+  },
+  "sources": {
+    "render.py": "259a11e599f8518cd6ab08693c099544b289ff865f9835471e4906f0eaefb956",
+    "models.json": "0363158876e911f03c8d4d78a94f3413ee8c31c1e4a6a0ccf1c24a1cf5dfc29f",
+    "probes.json": "92c355e25032b48f52d2b4f74f24b9cb56782b2bcdd853428ec974e6d90e5548"
+  }
+}

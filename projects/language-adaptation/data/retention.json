@@ -1,0 +1,14 @@
+[
+ ["What is six plus four?", "10", "12", "A"],
+ ["Which is a mammal?", "Salmon", "Horse", "B"],
+ ["Which is colder?", "Boiling water", "Ice", "B"],
+ ["What is the opposite of near?", "Far", "Low", "A"],
+ ["Which month follows April?", "May", "March", "A"],
+ ["Which animal has feathers?", "Cat", "Robin", "B"],
+ ["How many hours are in a day?", "24", "60", "A"],
+ ["Where is Kyoto?", "Brazil", "Japan", "B"],
+ ["Which number is even?", "17", "8", "B"],
+ ["Which instrument has keys?", "Piano", "Drum", "A"],
+ ["Which word is a color?", "Yellow", "Dinner", "A"],
+ ["Which object tells the time?", "Cup", "Clock", "B"]
+]

@@ -1,0 +1,65 @@
+customer	label	first	followup
+c01	refund	I sent the shoes back last week. Where is my money?	Still no credit for the returned boots.
+c02	refund	Please reverse the second charge on my card.	The same order was billed twice. Can I get one payment back?
+c03	refund	You canceled my concert. Will you refund the tickets?	The show is off and I'd like my ticket money back.
+c04	refund	I paid for express but the box came late. Credit the difference?	Please reimburse the delivery surcharge.
+c05	refund	I returned a kettle and need the refund on my new card.	The old payment card is closed. Where will the return money go?
+c06	refund	The replacement cracked too. I want my money back.	No more exchanges please. Just refund me.
+c07	refund	Can you undo the automatic renewal charge?	I forgot to cancel and want the annual fee back.
+c08	refund	The hotel released my deposit but it isn't in my bank.	Where did the security deposit go after checkout?
+c09	refund	I need a partial refund for the missing bowl in the set.	Could you credit me for one piece instead of sending another?
+c10	refund	I have a return receipt. How long until the balance changes?	Still waiting for my refund after dropping off the parcel.
+c11	refund	You gave me store credit. Can I have cash instead?	I want the return paid back to my debit card.
+c12	refund	I missed the discount. Can you refund the extra ten dollars?	Please adjust yesterday's charge to the sale price.
+c13	refund	The bus never arrived. Please reverse the fare.	How can I get my fare back for a canceled route?
+c14	refund	I was charged after the free trial despite canceling. Can you return it?	Please refund that subscription fee.
+c15	refund	The bank shows less than the refund you promised.	Why did you keep part of my payment after the return?
+c16	refund	The class was full and I couldn't attend. Can I recover the fee?	I need my registration payment reimbursed.
+c17	access	I forgot my password. Can you reset it?	The password reset link expired again.
+c18	access	My phone broke and I can't get a login code.	How do I sign in without my old phone?
+c19	access	Too many attempts locked my account.	Can you unlock my profile so I can get in?
+c20	access	I lost my recovery codes.	My backup codes are gone and the site asks for one.
+c21	access	The login screen keeps refreshing after I enter my details.	I sign in and it sends me right back to the login page.
+c22	access	Someone changed my password and I can't sign in.	Please help me regain control of my account.
+c23	access	I can't remember which email I signed up with.	How do I find my username?
+c24	access	Your sign-in email never reaches me.	I checked spam but the login link isn't there.
+c25	access	How do I turn on two-step verification?	I want to require a code each time I log in.
+c26	access	My fingerprint stopped working in the app.	Can I get in with a PIN instead of biometrics?
+c27	access	My work sign-in says permission denied.	The company login won't let me in.
+c28	access	The new password is rejected even after a reset.	It says wrong credentials on every device.
+c29	access	I got signed out everywhere. Can you restore my session?	Why do I have to log in again each minute?
+c30	access	The verification text comes after the code expires.	Can I receive my login code by voice?
+c31	access	I want to revoke login access for a stolen tablet.	How can I sign out just that missing device?
+c32	access	The app says my account is disabled.	How do I get my profile unlocked?
+c33	delivery	Where is my package?	The parcel tracking page hasn't changed in days.
+c34	delivery	Please send the order to my office instead.	Can I change the shipping address before dispatch?
+c35	delivery	The courier says delivered but the porch is empty.	My box went to the wrong house.
+c36	delivery	Can you leave the package with a neighbor?	Please give the driver instructions for the drop off.
+c37	delivery	When will the replacement ship?	I need a tracking number for the second shipment.
+c38	delivery	I missed the courier. Can you try again tomorrow?	How do I arrange another delivery attempt?
+c39	delivery	My tracking number says invalid.	Which carrier has my order?
+c40	delivery	I want to collect my parcel at a locker.	Can the driver divert my box to a pickup point?
+c41	delivery	Only half the order arrived. Is the rest coming?	Are the missing plates in another shipment?
+c42	delivery	The address on the shipping label has the wrong unit.	Can you tell the courier to use apartment six?
+c43	delivery	Can you hold the shipment until next week?	I am away and need a later drop off.
+c44	delivery	Do you ship to an island address?	Can the package reach my postal code?
+c45	delivery	The parcel is stuck at customs.	Do you need anything from me to release the shipment?
+c46	delivery	Will the order get here by Friday?	What is the estimated arrival date?
+c47	delivery	The tracking says returned to sender. Can you resend it?	Please arrange another shipment of the same goods.
+c48	delivery	Does the courier need a signature?	Do I need to be home when the box arrives?
+c49	invoice	Please email a copy of my invoice.	I need a duplicate bill for accounting.
+c50	invoice	The tax number on my receipt is wrong.	Can you reissue the receipt with our VAT details?
+c51	invoice	Where can I download last month's statement?	Please send a PDF of the monthly bill.
+c52	invoice	Can you put the company name on the invoice?	The receipt needs to show my employer instead of me.
+c53	invoice	The receipt link gives a blank page.	Can you attach my proof of payment here?
+c54	invoice	I need an itemized bill for the workshop.	Please list parts and labor separately on my invoice.
+c55	invoice	Please mail my receipt to the finance team.	Can you change the billing contact for future invoices?
+c56	invoice	Can I get the invoice in French?	I need a translated copy of this bill.
+c57	invoice	The amount is correct but the invoice date is wrong.	Please fix the issue date on the document.
+c58	invoice	Can I get one statement for all my orders?	I need a consolidated monthly invoice.
+c59	invoice	My accountant needs proof that the balance was paid.	Can you mark the bill as settled?
+c60	invoice	The printed receipt faded. Can I get another?	I need a readable copy of the purchase record.
+c61	invoice	Can you include my purchase order number on the bill?	The invoice needs our internal reference.
+c62	invoice	How can I export all my receipts as a spreadsheet?	I need billing records in CSV format.
+c63	invoice	The invoice attachment asks for a password.	How do I open the encrypted receipt file?
+c64	invoice	I need the credit note for my refund.	Please send a document showing the reversed charge.

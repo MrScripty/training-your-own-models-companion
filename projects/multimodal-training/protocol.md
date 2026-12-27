@@ -1,0 +1,9 @@
+# Can a report follow the pixels?
+
+Reuse the exact 256 px synthetic images from the classifier study. Each washer contributes two views to just one split. A constant prompt asks for two JSON fields. Action is determined by condition. A correct report therefore only requires a three-way classification and formatting. The reference baseline is the untouched instruction model. For a cheaper alternative serialize the classifier result with the same rule.
+
+Fit rank-16 adapters on the language decoder's full-attention queries and values for three shuffled passes of 192 training images. Freeze the visual tower. Use seeds 7 and 19, BF16, AdamW, no weight decay, constant learning rate and no selection of intermediate weights. Greedy decode at most 32 new tokens. Evaluate all final checkpoints on validation. Only then score the same weights on test.
+
+Repeat with no image and a cyclic permutation of the three condition groups. Every swap changes the correct answer and preserves view number. Keep the original target for both controls and count matches to the replacement separately. This deliberate mismatch is stronger than random shuffling. A fluent report with missing input is a failure of the surrounding product even if the guess is lucky. Block missing images before deployment.
+
+Count schema-valid outputs, complete reports matching the original pair, wrong conditions, false defect claims on intact parts and a wrong type of damage on defective parts. Invalid reports always lose exact credit. Count any parseable chipped or scratched condition on an intact target as a false alarm, including action errors. Thresholds per seed for this exercise are at least 90% complete matches with pictures, at least 30 percentage points above each control and zero false alarms with pictures. No claims about factory use.

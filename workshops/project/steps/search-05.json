@@ -1,0 +1,32 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Search 05",
+  "run": {
+    "environment": "environments/cpu",
+    "command": [
+      "python",
+      "walk.py",
+      "search",
+      "--round",
+      "5",
+      "--out",
+      "{output}/decision.json"
+    ],
+    "sources": [
+      "audit.py",
+      "notes/search.json",
+      "recipes/search.json",
+      "records/search/01-validation.json",
+      "records/search/05-validation.json",
+      "selection.json",
+      "walk.py"
+    ],
+    "outputs": {
+      "decision": {
+        "path": "decision.json",
+        "role": "file"
+      }
+    }
+  }
+}

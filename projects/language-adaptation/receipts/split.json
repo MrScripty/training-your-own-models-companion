@@ -1,0 +1,79 @@
+{
+  "train": {
+    "cases": 144,
+    "jobs": 18,
+    "sha256": "b0f82f0650aa78ec6b2f5acd848af2d4652f137b568e51a3204fd90ead16e587",
+    "plans": {
+      "uncertain": 36,
+      "dated": 36,
+      "open": 36,
+      "undated": 36
+    }
+  },
+  "validation": {
+    "cases": 48,
+    "jobs": 6,
+    "sha256": "233274d31346b2a6aeaaedfb23ef89d63e8193c17c1eb750a27e8819e60c0df7",
+    "plans": {
+      "uncertain": 12,
+      "dated": 12,
+      "open": 12,
+      "undated": 12
+    }
+  },
+  "test": {
+    "cases": 48,
+    "jobs": 6,
+    "sha256": "3bc093c49c40985cdb7ca3cbd4f5ae37b7e3da533dbc3e69a2e3693585efde93",
+    "plans": {
+      "uncertain": 12,
+      "dated": 12,
+      "open": 12,
+      "undated": 12
+    }
+  },
+  "templates": {
+    "qwen": {
+      "train": {
+        "ids": "aef704a0d5048631ebb073b409c1970e1a2969ff89f2e5f461da2ecb423f5d98",
+        "longest": 138
+      },
+      "validation": {
+        "ids": "d55c00e6709b80549f22947552a51929b8844a94a4215e55039819057a23ce86",
+        "longest": 140
+      },
+      "test": {
+        "ids": "699a410bc33c6aa850a80b4068766cae9c24be0119fcf46fe1ebb5fc1efb24c0",
+        "longest": 137
+      }
+    },
+    "lfm": {
+      "train": {
+        "ids": "aef704a0d5048631ebb073b409c1970e1a2969ff89f2e5f461da2ecb423f5d98",
+        "longest": 136
+      },
+      "validation": {
+        "ids": "d55c00e6709b80549f22947552a51929b8844a94a4215e55039819057a23ce86",
+        "longest": 140
+      },
+      "test": {
+        "ids": "699a410bc33c6aa850a80b4068766cae9c24be0119fcf46fe1ebb5fc1efb24c0",
+        "longest": 138
+      }
+    },
+    "smol": {
+      "train": {
+        "ids": "aef704a0d5048631ebb073b409c1970e1a2969ff89f2e5f461da2ecb423f5d98",
+        "longest": 163
+      },
+      "validation": {
+        "ids": "d55c00e6709b80549f22947552a51929b8844a94a4215e55039819057a23ce86",
+        "longest": 165
+      },
+      "test": {
+        "ids": "699a410bc33c6aa850a80b4068766cae9c24be0119fcf46fe1ebb5fc1efb24c0",
+        "longest": 163
+      }
+    }
+  }
+}

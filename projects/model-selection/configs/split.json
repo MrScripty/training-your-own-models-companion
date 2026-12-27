@@ -1,0 +1,4 @@
+{
+  "seed": 7341,
+  "customers_per_label": {"train": 9, "validation": 3, "test": 4}
+}

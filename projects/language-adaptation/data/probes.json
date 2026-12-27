@@ -1,0 +1,22 @@
+[
+  {
+    "id": "correction",
+    "message": "For the crate check, we counted 47 crates. Sorry, 46. Two are cracked. Jo will replace them on Friday.",
+    "target": "Crate check: partly done. 46 crates checked, 2 cracked. Next step: Jo will replace them on Friday."
+  },
+  {
+    "id": "blocked",
+    "message": "We can't start the video upload until finance approves the budget. No follow-up agreed.",
+    "target": "Video upload: blocked. Waiting for budget approval. Next step: not agreed."
+  },
+  {
+    "id": "uncertain",
+    "message": "All 12 labels printed fine. Mei might bring them over but hasn't committed.",
+    "target": "Label printing: done. 12 labels printed, no problems. Next step: not agreed."
+  },
+  {
+    "id": "undated",
+    "message": "The café inventory is complete. Nine tins counted and all fine. Inés agreed to file the list, no date yet.",
+    "target": "Café inventory: done. 9 tins counted, no problems. Next step: Inés will file the list, no date set."
+  }
+]
