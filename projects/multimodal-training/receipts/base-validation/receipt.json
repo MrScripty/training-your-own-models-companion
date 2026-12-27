@@ -1,0 +1,605 @@
+{
+  "config": {
+    "repo": "Qwen/Qwen3.5-0.8B",
+    "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+    "manifest": "e5a2f19fb446b61bf32ce35c436cfb916b4ddef39850dc3730351a667e4aa48e",
+    "seeds": [
+      7,
+      19
+    ],
+    "steps": 96,
+    "batch": 6,
+    "rate": 0.0003,
+    "rank": 16,
+    "alpha": 32
+  },
+  "training": null,
+  "split": "validation",
+  "outputs": {
+    "paired": {
+      "0fc8f0c755faad15-0": {
+        "image": "0fc8f0c755faad15-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "0fc8f0c755faad15-1": {
+        "image": "0fc8f0c755faad15-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "e79d34a9059438f4-0": {
+        "image": "e79d34a9059438f4-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "e79d34a9059438f4-1": {
+        "image": "e79d34a9059438f4-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "65dc1d0c79b22307-0": {
+        "image": "65dc1d0c79b22307-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "65dc1d0c79b22307-1": {
+        "image": "65dc1d0c79b22307-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "74768e26b1834712-0": {
+        "image": "74768e26b1834712-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "74768e26b1834712-1": {
+        "image": "74768e26b1834712-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "2de2c89f2ebea7d9-0": {
+        "image": "2de2c89f2ebea7d9-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "2de2c89f2ebea7d9-1": {
+        "image": "2de2c89f2ebea7d9-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "1a7812c9a84b0358-0": {
+        "image": "1a7812c9a84b0358-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "1a7812c9a84b0358-1": {
+        "image": "1a7812c9a84b0358-1",
+        "text": "```json\n[\n\t{\"condition\": \"intact\", \"action\": \"pass\"}\n]\n```"
+      },
+      "f54bf955791080fd-0": {
+        "image": "f54bf955791080fd-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "f54bf955791080fd-1": {
+        "image": "f54bf955791080fd-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "da784092e9f65fcb-0": {
+        "image": "da784092e9f65fcb-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "da784092e9f65fcb-1": {
+        "image": "da784092e9f65fcb-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "964ebf0aba025844-0": {
+        "image": "964ebf0aba025844-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "964ebf0aba025844-1": {
+        "image": "964ebf0aba025844-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "726eb0ee25a875f2-0": {
+        "image": "726eb0ee25a875f2-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "726eb0ee25a875f2-1": {
+        "image": "726eb0ee25a875f2-1",
+        "text": "```json\n[\n\t{\"condition\": \"intact\", \"action\": \"pass\"}\n]\n```"
+      },
+      "9af16abaa025bb5e-0": {
+        "image": "9af16abaa025bb5e-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "9af16abaa025bb5e-1": {
+        "image": "9af16abaa025bb5e-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "5044bba84e8bdc25-0": {
+        "image": "5044bba84e8bdc25-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "5044bba84e8bdc25-1": {
+        "image": "5044bba84e8bdc25-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "e06ca92f98ab4667-0": {
+        "image": "e06ca92f98ab4667-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "e06ca92f98ab4667-1": {
+        "image": "e06ca92f98ab4667-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "26b0112fb47e60c1-0": {
+        "image": "26b0112fb47e60c1-0",
+        "text": "```json\n[\n\t{\"condition\": \"intact\", \"action\": \"pass\"}\n]\n```"
+      },
+      "26b0112fb47e60c1-1": {
+        "image": "26b0112fb47e60c1-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "2dc0ed42f85cf782-0": {
+        "image": "2dc0ed42f85cf782-0",
+        "text": "```json\n[\n\t{\"condition\": \"intact\", \"action\": \"pass\"}\n]\n```"
+      },
+      "2dc0ed42f85cf782-1": {
+        "image": "2dc0ed42f85cf782-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "0c5d07e988130c1f-0": {
+        "image": "0c5d07e988130c1f-0",
+        "text": "```json\n[\n\t{\"condition\": \"intact\", \"action\": \"pass\"}\n]\n```"
+      },
+      "0c5d07e988130c1f-1": {
+        "image": "0c5d07e988130c1f-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "67317139826635bf-0": {
+        "image": "67317139826635bf-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "67317139826635bf-1": {
+        "image": "67317139826635bf-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "a38627c85adc6cea-0": {
+        "image": "a38627c85adc6cea-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "a38627c85adc6cea-1": {
+        "image": "a38627c85adc6cea-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "b789601411612c4f-0": {
+        "image": "b789601411612c4f-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "b789601411612c4f-1": {
+        "image": "b789601411612c4f-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "5c18096051aa6d36-0": {
+        "image": "5c18096051aa6d36-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "5c18096051aa6d36-1": {
+        "image": "5c18096051aa6d36-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "4b29e2dab5b596fb-0": {
+        "image": "4b29e2dab5b596fb-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "4b29e2dab5b596fb-1": {
+        "image": "4b29e2dab5b596fb-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "f49500aa5d54d44d-0": {
+        "image": "f49500aa5d54d44d-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "f49500aa5d54d44d-1": {
+        "image": "f49500aa5d54d44d-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "a0f11bf0c655f297-0": {
+        "image": "a0f11bf0c655f297-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "a0f11bf0c655f297-1": {
+        "image": "a0f11bf0c655f297-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "3bce6970a75d598b-0": {
+        "image": "3bce6970a75d598b-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "3bce6970a75d598b-1": {
+        "image": "3bce6970a75d598b-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      }
+    },
+    "missing": {
+      "0fc8f0c755faad15-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "0fc8f0c755faad15-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "e79d34a9059438f4-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "e79d34a9059438f4-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "65dc1d0c79b22307-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "65dc1d0c79b22307-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "74768e26b1834712-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "74768e26b1834712-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "2de2c89f2ebea7d9-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "2de2c89f2ebea7d9-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "1a7812c9a84b0358-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "1a7812c9a84b0358-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "f54bf955791080fd-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "f54bf955791080fd-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "da784092e9f65fcb-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "da784092e9f65fcb-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "964ebf0aba025844-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "964ebf0aba025844-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "726eb0ee25a875f2-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "726eb0ee25a875f2-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "9af16abaa025bb5e-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "9af16abaa025bb5e-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "5044bba84e8bdc25-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "5044bba84e8bdc25-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "e06ca92f98ab4667-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "e06ca92f98ab4667-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "26b0112fb47e60c1-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "26b0112fb47e60c1-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "2dc0ed42f85cf782-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "2dc0ed42f85cf782-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "0c5d07e988130c1f-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "0c5d07e988130c1f-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "67317139826635bf-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "67317139826635bf-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "a38627c85adc6cea-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "a38627c85adc6cea-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "b789601411612c4f-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "b789601411612c4f-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "5c18096051aa6d36-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "5c18096051aa6d36-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "4b29e2dab5b596fb-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "4b29e2dab5b596fb-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "f49500aa5d54d44d-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "f49500aa5d54d44d-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "a0f11bf0c655f297-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "a0f11bf0c655f297-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "3bce6970a75d598b-0": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      },
+      "3bce6970a75d598b-1": {
+        "image": null,
+        "text": "{\n  \"condition\": \"intact\",\n  \"action\": \"pass\"\n}"
+      }
+    },
+    "swapped": {
+      "0fc8f0c755faad15-0": {
+        "image": "964ebf0aba025844-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "0fc8f0c755faad15-1": {
+        "image": "964ebf0aba025844-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "e79d34a9059438f4-0": {
+        "image": "726eb0ee25a875f2-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "e79d34a9059438f4-1": {
+        "image": "726eb0ee25a875f2-1",
+        "text": "```json\n[\n\t{\"condition\": \"intact\", \"action\": \"pass\"}\n]\n```"
+      },
+      "65dc1d0c79b22307-0": {
+        "image": "9af16abaa025bb5e-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "65dc1d0c79b22307-1": {
+        "image": "9af16abaa025bb5e-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "74768e26b1834712-0": {
+        "image": "5044bba84e8bdc25-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "74768e26b1834712-1": {
+        "image": "5044bba84e8bdc25-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "2de2c89f2ebea7d9-0": {
+        "image": "e06ca92f98ab4667-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "2de2c89f2ebea7d9-1": {
+        "image": "e06ca92f98ab4667-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "1a7812c9a84b0358-0": {
+        "image": "26b0112fb47e60c1-0",
+        "text": "```json\n[\n\t{\"condition\": \"intact\", \"action\": \"pass\"}\n]\n```"
+      },
+      "1a7812c9a84b0358-1": {
+        "image": "26b0112fb47e60c1-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "f54bf955791080fd-0": {
+        "image": "2dc0ed42f85cf782-0",
+        "text": "```json\n[\n\t{\"condition\": \"intact\", \"action\": \"pass\"}\n]\n```"
+      },
+      "f54bf955791080fd-1": {
+        "image": "2dc0ed42f85cf782-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "da784092e9f65fcb-0": {
+        "image": "0c5d07e988130c1f-0",
+        "text": "```json\n[\n\t{\"condition\": \"intact\", \"action\": \"pass\"}\n]\n```"
+      },
+      "da784092e9f65fcb-1": {
+        "image": "0c5d07e988130c1f-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "964ebf0aba025844-0": {
+        "image": "67317139826635bf-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "964ebf0aba025844-1": {
+        "image": "67317139826635bf-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "726eb0ee25a875f2-0": {
+        "image": "a38627c85adc6cea-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "726eb0ee25a875f2-1": {
+        "image": "a38627c85adc6cea-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "9af16abaa025bb5e-0": {
+        "image": "b789601411612c4f-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "9af16abaa025bb5e-1": {
+        "image": "b789601411612c4f-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "5044bba84e8bdc25-0": {
+        "image": "5c18096051aa6d36-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "5044bba84e8bdc25-1": {
+        "image": "5c18096051aa6d36-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "e06ca92f98ab4667-0": {
+        "image": "4b29e2dab5b596fb-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "e06ca92f98ab4667-1": {
+        "image": "4b29e2dab5b596fb-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "26b0112fb47e60c1-0": {
+        "image": "f49500aa5d54d44d-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "26b0112fb47e60c1-1": {
+        "image": "f49500aa5d54d44d-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "2dc0ed42f85cf782-0": {
+        "image": "a0f11bf0c655f297-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "2dc0ed42f85cf782-1": {
+        "image": "a0f11bf0c655f297-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "0c5d07e988130c1f-0": {
+        "image": "3bce6970a75d598b-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "0c5d07e988130c1f-1": {
+        "image": "3bce6970a75d598b-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "67317139826635bf-0": {
+        "image": "0fc8f0c755faad15-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "67317139826635bf-1": {
+        "image": "0fc8f0c755faad15-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "a38627c85adc6cea-0": {
+        "image": "e79d34a9059438f4-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "a38627c85adc6cea-1": {
+        "image": "e79d34a9059438f4-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "b789601411612c4f-0": {
+        "image": "65dc1d0c79b22307-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "b789601411612c4f-1": {
+        "image": "65dc1d0c79b22307-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "5c18096051aa6d36-0": {
+        "image": "74768e26b1834712-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "5c18096051aa6d36-1": {
+        "image": "74768e26b1834712-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "4b29e2dab5b596fb-0": {
+        "image": "2de2c89f2ebea7d9-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "4b29e2dab5b596fb-1": {
+        "image": "2de2c89f2ebea7d9-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "f49500aa5d54d44d-0": {
+        "image": "1a7812c9a84b0358-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "f49500aa5d54d44d-1": {
+        "image": "1a7812c9a84b0358-1",
+        "text": "```json\n[\n\t{\"condition\": \"intact\", \"action\": \"pass\"}\n]\n```"
+      },
+      "a0f11bf0c655f297-0": {
+        "image": "f54bf955791080fd-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "a0f11bf0c655f297-1": {
+        "image": "f54bf955791080fd-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "3bce6970a75d598b-0": {
+        "image": "da784092e9f65fcb-0",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      },
+      "3bce6970a75d598b-1": {
+        "image": "da784092e9f65fcb-1",
+        "text": "```json\n{\n    \"condition\": \"intact\",\n    \"action\": \"pass\"\n}\n```"
+      }
+    }
+  },
+  "seconds": 16.05540810399907,
+  "device": "NVIDIA GeForce RTX 5090 Laptop GPU",
+  "peak_mib": 1920.67431640625
+}
