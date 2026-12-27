@@ -1,0 +1,43 @@
+{
+  "tuldok": "1b3d8952d54ba200ac73a51cb33621436e543f48",
+  "companion": "de1c051e2e9918a9d1582e55381761171aa760f7",
+  "host": "Linux, CPython 3.12.3, PostgreSQL 16",
+  "change": "Append a blank line and # Dependency replay check. to prepare.py in a temporary clone.",
+  "plans": {
+    "initial": {
+      "build": 3,
+      "set-up": 2,
+      "blocked": 0,
+      "ready": 0,
+      "built": 0
+    },
+    "unchanged": {
+      "build": 0,
+      "set-up": 0,
+      "blocked": 0,
+      "ready": 2,
+      "built": 3
+    },
+    "changed": {
+      "build": 3,
+      "set-up": 0,
+      "blocked": 0,
+      "ready": 2,
+      "built": 0
+    }
+  },
+  "checks": {
+    "majority": {
+      "cases": 24,
+      "match": "exact ordered IDs and probability arrays",
+      "builds": 2,
+      "sha256": "286d2df9588db8310ad22de1769c08d139dd7274fccc2460b5dad960f9ac865f"
+    },
+    "tfidf": {
+      "cases": 24,
+      "match": "exact ordered IDs and probability arrays",
+      "builds": 2,
+      "sha256": "a07e36e72cb0906d3c175fd4cae651c9bfe1013a0baf52459211cb369150491e"
+    }
+  }
+}

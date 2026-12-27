@@ -55,3 +55,23 @@ python evaluate.py runs/split runs/holdout --final runs/dev/report.json
 See [the run record](receipts/routing/README.md) and [data notes](data/README.md). Add `--offline` to each fit command to use already cached weights. The scripts load the backbone and leave unused language model heads behind. No pretrained weight is updated.
 
 The optional Tuldok steps `prepare`, `majority` and `tfidf` cover the fixed split and classical validation path. They require the declared Python environments. The transformer and final evaluations use the Python commands above. The final split is never requested by a managed scoring step.
+
+## Reproduce the managed dependency check
+
+The [managed record](receipts/managed.json) covers two CPU baselines on the validation split. Use a spare clone of companion revision `de1c051` on a disposable branch, with a private Tuldok product directory and database. Follow the pinned [local setup](https://github.com/MrScripty/Tuldok/blob/1b3d8952/docs/research-projects.md). Only run project code you have reviewed. The initial launcher interpreter lacked `os.pidfd_open`. A Linux system Python 3.12.3 environment for Tuldok fixed the launch. Check this in the interpreter running Tuldok, separately from the two project environments.
+
+From this project directory, set `CPU` to a Python 3.12 executable and `CLASSICAL` to a Python 3.14 executable with `requirements.txt` installed. Use the Tuldok interpreter for the following commands.
+
+```sh
+python -c 'import os; print(os.pidfd_open)'
+python -m tuldok_project plan project steps/tfidf steps/majority --json
+python -m tuldok_project build project steps/prepare --connect cpu="$CPU"
+python -m tuldok_project build project steps/tfidf steps/majority --connect classical="$CLASSICAL"
+python -m tuldok_project plan project steps/tfidf steps/majority --json
+```
+
+Review the plan before approving each build. Bind one environment at a time. A single repeated `--connect` option left one environment unbound during our check. For the recorded run we bound both before building the three steps together.
+
+Repeat the build without changes. The unchanged plan should have zero steps to build. In the spare clone, append a comment to `prepare.py`, then commit just that file. Repeat the plan and build. Expect the preparation step and both readers to rebuild. Even a harmless edit changes a declared source. Tuldok cannot infer that predictions should stay the same.
+
+For each baseline, compare both managed output files against `receipts/routing/validation/<method>.json`. Keep ordered pairs of case ID and probability vector. Both builds reproduced all 24 pairs per method exactly on the same host. Timing and source fingerprints can differ. The recorded digest is SHA-256 of Python's `json.dumps([(r["id"], r["probabilities"]) for r in cases]).encode()`. The receipt covers a single installation, with no cross-machine reproducibility claim.
