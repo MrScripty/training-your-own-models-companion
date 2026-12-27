@@ -44,8 +44,14 @@ def fit(model, cfg, seed):
     pool = readings(768, 412)[0]
     method = cfg["method"]
     logits, cost = None, {}
+    inputs, labels = x, y
+    if cfg.get("extra_labels"):
+        u, v = readings(cfg["extra_labels"], 415)
+        inputs, labels = torch.cat([x,u]), torch.cat([y,v])
+        if method == "direct":
+            x, y = inputs, labels
     if method != "direct":
-        logits, cost = teach(seed, x, y, pool)
+        logits, cost = teach(seed, inputs, labels, pool)
     opt = torch.optim.Adam(model.parameters(), lr=.01)
     rng = torch.Generator().manual_seed(seed + 200)
     start = perf_counter()
@@ -64,7 +70,8 @@ def fit(model, cfg, seed):
             else:
                 t = cfg["temperature"]
                 imitation = t*t * F.cross_entropy(output/t, (targets/t).softmax(1))
-            loss = .5 * (truth + imitation)
+            weight = cfg.get("weight", .5)
+            loss = (1-weight)*truth + weight*imitation
         loss.backward()
         opt.step()
     return dict(**cost, student_s=perf_counter()-start)
