@@ -1,0 +1,75 @@
+{
+  "family": "qwen",
+  "revision": [
+    "Qwen/Qwen3-0.6B",
+    "c1899de289a04d12100db370d81485cdf75e47ca"
+  ],
+  "method": "qlora",
+  "seed": 7,
+  "split": "test",
+  "scores": {
+    "exact": 1,
+    "format": 1,
+    "extra": 0,
+    "job": 1,
+    "status": 1,
+    "result": 1,
+    "plan": 1,
+    "uncertain_plan": 1,
+    "corrected_result": 1
+  },
+  "retention": {
+    "choices": [
+      "A",
+      "B",
+      "A",
+      "A",
+      "A",
+      "A",
+      "A",
+      "B",
+      "B",
+      "A",
+      "A",
+      "B"
+    ],
+    "correct": 10
+  },
+  "solo_ms": [
+    1036.9578190002358,
+    1023.6670480007888,
+    978.168972000276,
+    1107.4357310026244,
+    975.4812630017113,
+    1015.4312269987713
+  ],
+  "median_ms": 1019.54913749978,
+  "peak_mib": 713.13134765625,
+  "batch_seconds": 8.313107310001215,
+  "environment": {
+    "device": "NVIDIA GeForce RTX 5090 Laptop GPU",
+    "python": "3.14.7",
+    "cuda": "13.4",
+    "packages": {
+      "torch": "2.15.0+cu134",
+      "transformers": "5.22.2",
+      "peft": "0.21.2",
+      "bitsandbytes": "0.51.0",
+      "accelerate": "1.15.0",
+      "safetensors": "0.8.0"
+    }
+  },
+  "files": {
+    "engine.py": "87f069bc7a4c4d2717ce26050c226c8ba2e09f61a070bf0f541d70af130d0f2c",
+    "render.py": "259a11e599f8518cd6ab08693c099544b289ff865f9835471e4906f0eaefb956",
+    "prepare.py": "3facf9ea841bca3bd6378cbcba1d9ead74f0aef835192e7b6a61d72a505a3cbf",
+    "train.py": "29c90a578763c25811be41e0353a84357a80f5220727a275713e92a46a13534d",
+    "evaluate.py": "903df91b72ecc4c744eed09955a7e544668241a6467249416abc140c3590d589",
+    "score.py": "fedd4e3c89bb40c842b6bdddaf959ceaccca3134a71b61e9025c2fbaab42b2d6",
+    "protocol.md": "15efada077ed09d341f41df977c194d87ac19114d7fa801a858f96d5345a1756",
+    "data/retention.json": "6da970a92fb9fe8c874c7804102e53b44ccf291ae4ad20d70c29ffa0ecaad6e8",
+    "configs/models.json": "0363158876e911f03c8d4d78a94f3413ee8c31c1e4a6a0ccf1c24a1cf5dfc29f",
+    "configs/study.json": "b1e64aa745c38a576b4e021e5d1edf601acfac2adad9c58eac8927ac18710913",
+    "configs/split.json": "04b09684b49ba55b7a776a517b7c45bdba2e1b368faf4cea2fafc3cef2d1914f"
+  }
+}

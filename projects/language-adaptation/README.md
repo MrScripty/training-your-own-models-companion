@@ -36,8 +36,39 @@ Predict which of the three passes a 128-token limit. Then run `python render.py 
 
 Run `python -m tuldok_project check project --json` with Tuldok available. The step uses offline mode. Populate the managed environment's cache with the three pinned snapshots before requesting a run. Keep that cache immutable during comparison. Tuldok tracks the revision list and local sources. It cannot detect arbitrary edits inside an external cache. Compare the output digests against the archived audit.
 
-## Still to measure
+## Repeat the work-order study
 
-Compare untouched and adapted models on exact fields, unsupported additions and retained abilities. Use held-out jobs, inspect adapter targets, hold tuning effort constant and report actual tokens per family. These checks establish which answer tokens would be trained. They give no evidence yet about model quality.
+Read the [protocol](protocol.md), [generated data notes](data/README.md) and [fixed recipes](configs/study.json). The archive scorer only needs Python. It checks the same code, configurations, cases and scores against each record.
 
-Follow the [experiment guide](../../docs/experiments.md).
+```sh
+python study.py receipts/work-orders
+python study.py receipts/work-orders --final-test
+```
+
+For a new run install the CUDA training dependencies in the same virtual environment. Use the environment's interpreter for the driver because it launches every subprocess with that interpreter. Choose a fresh root for each independent study. An interrupted run can reuse complete results under that root.
+
+```sh
+python -m pip install -r requirements-train.txt
+python prepare.py runs/data --templates
+python study.py runs/new --run
+# Record the validation decision and leave the fitted checkpoints alone.
+python study.py runs/new --run --final-test
+```
+
+Our run used cached weights with `--offline` and `--queue /path/to/gpu.sh` on both driver calls. A queue wrapper executes the command in its arguments. The optional `--archive` takes a new directory for validation and the same directory for test. Keep it separate from the training root. It copies small receipts and answers without weights. The LFM2 experiment used the PyTorch fallback for causal convolution. The first attempt to launch test used a system interpreter without torch. No model ran until we switched back to the training environment.
+
+## What the holdout can tell you
+
+The validation grid at `e07f600` went to test unchanged. All four untouched baselines scored zero complete matches. Look at Qwen's [first answer](receipts/work-orders/qwen-base-test/answers.json). It copied both the initial number and its correction, repeated an unconfirmed plan and left the job placeholder in place. Even an accurate paraphrase would lose exact credit.
+
+All ten adapted checkpoints matched every one of the 48 test references and passed the small retention guard. No extra mentions were detected. A new job title in a familiar sentence is easy here. A different writer, unfamiliar action or malformed note has yet to be tried. These are six held-out jobs, each with eight related notes. Running another seed adds no new jobs.
+
+| Recipe | Training tokens per fit | Correct probes out of 12, seeds 7 and 19 | Peak training MiB, larger run rounded |
+|---|---:|---|---:|
+| Qwen LoRA | 53577 | 9, 10 | 4334 |
+| LFM2 LoRA | 53337 | 8, 8 | 2184 |
+| SmolLM2 LoRA | 63729 | 6, 6 | 2779 |
+| Qwen full | 53577 | 11, 12 | 10303 |
+| Qwen QLoRA | 53577 | 10, 8 | 3522 |
+
+Use the [per-run records](receipts/work-orders/test.json) for unrounded peaks, graded tokens, elapsed times and latency. The matching untouched probe counts were 8, 7 and 6 respectively for Qwen, LFM2 and SmolLM2. Four-bit Qwen got 6. Those questions are fixed checks, too few to establish general improvement. LFM2 is a reasonable first trial under a small memory budget. Match a fresh sample of your own notes before committing.
