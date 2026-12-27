@@ -68,3 +68,13 @@ class Score(unittest.TestCase):
         gold = {"plain-a":"x","plain-b":"y"}
         result = score("search", gold, {"plain-a":["a","b","x"],"plain-b":["c","d","e"]})
         self.assertEqual((result["plain3"],result["plain1"]), (1,0))
+
+    def test_one_known_identifier_or_clarify(self):
+        from lookup import identify
+        codes = {"P-170", "P-171"}
+        self.assertEqual(identify("See p170 or P-170", codes), "P-170")
+        self.assertEqual(identify("P-170 and P171", codes), "clarify")
+        self.assertEqual(identify("P-199", codes), "clarify")
+        self.assertEqual(identify("A pale stripe", codes), "search")
+        self.assertEqual(identify("P1700", codes), "search")
+        self.assertEqual(identify("P170", codes, False), "search")

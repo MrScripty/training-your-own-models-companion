@@ -3,6 +3,7 @@ import csv
 import sys
 
 import numpy as np
+from lookup import identify
 from audit import ROOT, digest
 
 sys.path.insert(0,str(ROOT.parent/"projects/retrieval"))
@@ -39,6 +40,16 @@ def rank(cfg,query,words,vectors,rows):
         return vectors + cfg["weight"]*words
     if method=="switch":
         return words if words.max() >= cfg["minimum"] else vectors
+    if method=="lookup":
+        codes = {row["code"]:i for i,row in enumerate(rows)}
+        key = identify(query,set(codes),cfg["compact"])
+        if key=="clarify":
+            raise ValueError("ask which article before ranking")
+        if key=="search":
+            return vectors + cfg.get("weight",0)*words
+        promoted = vectors.copy()
+        promoted[codes[key]] = vectors.max()+1
+        return promoted
     raise ValueError(method)
 
 
