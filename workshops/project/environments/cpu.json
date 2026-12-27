@@ -1,0 +1,8 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "environment",
+  "title": "Python on CPU",
+  "python": "3.12",
+  "device": "cpu",
+  "packages": {}
+}

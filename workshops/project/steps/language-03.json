@@ -1,0 +1,32 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Language 03",
+  "run": {
+    "environment": "environments/cpu",
+    "command": [
+      "python",
+      "walk.py",
+      "language",
+      "--round",
+      "3",
+      "--out",
+      "{output}/decision.json"
+    ],
+    "sources": [
+      "audit.py",
+      "notes/language.json",
+      "recipes/language.json",
+      "records/language/01-validation.json",
+      "records/language/03-validation.json",
+      "selection.json",
+      "walk.py"
+    ],
+    "outputs": {
+      "decision": {
+        "path": "decision.json",
+        "role": "file"
+      }
+    }
+  }
+}

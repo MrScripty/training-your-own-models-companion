@@ -1,0 +1,35 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Inspection 06",
+  "run": {
+    "environment": "environments/cpu",
+    "command": [
+      "python",
+      "walk.py",
+      "inspection",
+      "--round",
+      "6",
+      "--out",
+      "{output}/decision.json"
+    ],
+    "sources": [
+      "audit.py",
+      "inspection.py",
+      "notes/inspection.json",
+      "recipes/inspection.json",
+      "records/inspection/01-validation.json",
+      "records/inspection/06-validation.json",
+      "records/inspection/observations-validation.json",
+      "records/inspection/reduced-validation.json",
+      "selection.json",
+      "walk.py"
+    ],
+    "outputs": {
+      "decision": {
+        "path": "decision.json",
+        "role": "file"
+      }
+    }
+  }
+}

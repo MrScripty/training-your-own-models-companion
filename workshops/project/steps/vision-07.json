@@ -1,0 +1,32 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Vision 07",
+  "run": {
+    "environment": "environments/cpu",
+    "command": [
+      "python",
+      "walk.py",
+      "vision",
+      "--round",
+      "7",
+      "--out",
+      "{output}/decision.json"
+    ],
+    "sources": [
+      "audit.py",
+      "notes/vision.json",
+      "recipes/vision.json",
+      "records/vision/01-validation.json",
+      "records/vision/07-validation.json",
+      "selection.json",
+      "walk.py"
+    ],
+    "outputs": {
+      "decision": {
+        "path": "decision.json",
+        "role": "file"
+      }
+    }
+  }
+}

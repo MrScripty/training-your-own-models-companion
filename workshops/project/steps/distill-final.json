@@ -1,0 +1,35 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Distill final",
+  "run": {
+    "environment": "environments/cpu",
+    "command": [
+      "python",
+      "walk.py",
+      "distill",
+      "--final-test",
+      "--out",
+      "{output}/decision.json"
+    ],
+    "sources": [
+      "audit.py",
+      "notes/distill.json",
+      "recipes/distill.json",
+      "records/distill/01-test.json",
+      "records/distill/01-validation.json",
+      "records/distill/10-test.json",
+      "records/distill/10-validation.json",
+      "records/distill/11-test.json",
+      "records/distill/11-validation.json",
+      "selection.json",
+      "walk.py"
+    ],
+    "outputs": {
+      "decision": {
+        "path": "decision.json",
+        "role": "file"
+      }
+    }
+  }
+}
