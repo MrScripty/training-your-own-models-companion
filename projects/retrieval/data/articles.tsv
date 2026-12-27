@@ -1,0 +1,25 @@
+id	code	device	symptom	remedy	question
+A01	P-170	printer	A faint vertical band crosses each page.	Clean the optical window.	Why is there a pale stripe down my printouts?
+A02	P-171	printer	The sheet crumples at the exit.	Open the rear door and clear the rollers.	How do I stop the output being folded like an accordion?
+A03	P-172	printer	Several sheets feed at once.	Fan the stack and inspect the separation pad.	Why does it grab two pieces of paper together?
+A04	P-173	printer	Text rubs off the finished page.	Check that the media and heat settings agree.	The letters come away on my fingers. What should I change?
+A05	S-180	scanner	An image made on the glass has dark speckles.	Wipe the platen with a lint-free cloth.	Why do scans of white paper show little black dots?
+A06	S-181	scanner	Documents enter the feeder at an angle.	Center the movable guides.	How do I keep a stack going in straight?
+A07	S-182	scanner	The saved file omits the bottom of the image.	Choose the correct paper length.	Why is the last paragraph cut off in the PDF?
+A08	S-183	scanner	Small type becomes unreadable in the copy.	Raise the capture resolution.	Can I make tiny letters sharper in my scan?
+A09	C-190	camera	An indoor recording shows moving horizontal lines.	Match flicker control to the lighting frequency.	Why do bands move across my video under office lights?
+A10	C-191	camera	The image is hazy after moving indoors.	Let the lens reach room temperature.	How do I clear fog from the lens after coming in from the cold?
+A11	C-192	camera	The subject is dark against a bright window.	Move the light source behind the camera.	Why is the caller just a silhouette during daytime meetings?
+A12	C-193	camera	The picture repeatedly drifts out of focus.	Switch to a fixed focus distance.	Why does the face keep going blurry and clear again?
+A13	D-200	display	The image extends past the physical edges.	Disable overscan.	Where did the outside of my desktop go?
+A14	D-201	display	White areas have an orange cast in the evening.	Check the night color schedule.	Why does my monitor turn warm after sunset?
+A15	D-202	display	The screen goes blank when the lid closes.	Review the laptop power policy.	How do I keep an external monitor awake with my notebook shut?
+A16	D-203	display	The cursor appears on the wrong side of the second screen.	Rearrange the virtual desktops.	I move the mouse right but it crosses to the left monitor. Why?
+A17	M-210	microphone	The recording has loud bursts on consonants.	Fit a pop shield.	How do I soften the thumps when I say words starting with P?
+A18	M-211	microphone	Voices sound distant while the fan is loud.	Select the headset input.	Why does my laptop hear the room better than me?
+A19	M-212	microphone	The waveform flattens during loud speech.	Lower the input gain.	My voice distorts when I shout. How can I fix that?
+A20	M-213	microphone	Sound reaches only the left channel.	Use a mono input track.	How do I hear my recording in both ears?
+A21	K-220	keyboard	A single press enters repeated characters.	Increase the repeat delay.	Why do I get three letters when I tap once?
+A22	K-221	keyboard	Punctuation appears in unexpected positions.	Select the correct language layout.	Why is the quote key typing an at sign?
+A23	K-222	keyboard	Function keys change brightness instead of running shortcuts.	Toggle the function lock.	How can I use F5 to refresh the page again?
+A24	K-223	keyboard	The numeric pad moves the pointer.	Disable mouse keys.	Why do the number buttons steer the arrow?

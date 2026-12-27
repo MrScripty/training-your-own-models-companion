@@ -1,0 +1,6 @@
+numpy==2.5.4
+scipy==1.18.1
+scikit-learn==1.10.0
+torch==2.15.0
+transformers==5.22.2
+safetensors==0.8.0
