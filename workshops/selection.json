@@ -40,5 +40,14 @@
     ],
     "recipes": "a310b7aefa8b4bccbbcc1238a37007f60298b3432c23dd79528f46e7e2d9bb6f",
     "reason": "Round 4 ties the best worst-seed score across both formats at the shortest successful duration. It needs no replay examples. Check it against the unchanged adapter."
+  },
+  "search": {
+    "rounds": [
+      1,
+      8,
+      9
+    ],
+    "recipes": "366d96303be1dccdbc9131179ba1ce62aa226abeeb6d2f5731b44e6c97b0f5e6",
+    "reason": "Round 9 wins by one first-place hit over 8. Freeze it as the candidate. Retain 8 as the simpler lookup control to isolate the added lexical vote. Both must preserve plain first-place hits and meet each top-three floor."
   }
 }
