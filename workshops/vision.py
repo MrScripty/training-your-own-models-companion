@@ -39,6 +39,12 @@ def fit(model, x, y, seed, cfg):
         loss.backward()
         nn.utils.clip_grad_norm_(model.parameters(), 1., error_if_nonfinite=True)
         opt.step()
+    if cfg.get("recalibrate"):
+        with torch.no_grad():
+            for module in model.backbone.modules():
+                if isinstance(module, nn.BatchNorm2d):
+                    module.momentum = 1.0
+            model.backbone.train()(x)
     return loss.item()
 
 

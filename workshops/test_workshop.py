@@ -23,3 +23,7 @@ class Score(unittest.TestCase):
         self.assertEqual(validate(run, "vision", 1, "validation", recipe, a)[0]["right"], 1)
         with self.assertRaises(ValueError):
             validate(run, "vision", 1, "validation", recipe, {"a": "chipped"})
+
+    def test_distillation_reports_paired_wins(self):
+        result = score("distill", {"a":0,"b":1}, {"a":1,"b":1})
+        self.assertEqual(result["accuracy"], 0.5)
