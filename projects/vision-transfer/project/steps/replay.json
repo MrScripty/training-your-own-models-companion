@@ -1,0 +1,27 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "step",
+  "title": "Render paired washer views",
+  "run": {
+    "environment": "environments/cpu",
+    "command": [
+      "python",
+      "prepare.py",
+      "{output}/parts"
+    ],
+    "sources": [
+      "prepare.py",
+      "configs/study.json"
+    ],
+    "outputs": {
+      "manifest": {
+        "path": "parts/cases.json",
+        "role": "file"
+      },
+      "crops": {
+        "path": "parts/crops.png",
+        "role": "file"
+      }
+    }
+  }
+}

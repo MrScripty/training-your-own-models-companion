@@ -1,0 +1,11 @@
+{
+  "format": "tuldok_definition_v1",
+  "kind": "environment",
+  "title": "Python on CPU",
+  "python": "3.14",
+  "device": "cpu",
+  "packages": {
+    "numpy": "2.5.4",
+    "pillow": "13.0.0"
+  }
+}
