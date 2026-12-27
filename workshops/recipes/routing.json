@@ -1,5 +1,9 @@
 [
  {"hypothesis": "The deployed cutoff will suggest an unrelated desk at least once.", "settings": {"threshold": 0.6}},
  {"hypothesis": "A higher threshold may remove unsafe suggestions, at the expense of too many valid ones.", "settings": {"threshold": 0.8}},
- {"hypothesis": "Teach a fifth review class. It may catch unrelated requests, but mixtures will still look familiar.", "settings": {"threshold": 0.6, "reject": true}}
+ {"hypothesis": "Teach a fifth review class. It may catch unrelated requests, but mixtures will still look familiar.", "settings": {"threshold": 0.6, "reject": true}},
+ {"hypothesis": "The shop-hours message shares common words with delivery. Removing English stop words should suppress that error.", "settings": {"threshold": 0.6, "stop": true}},
+ {"hypothesis": "Character fragments may recover unfamiliar word endings that word search dropped.", "settings": {"threshold": 0.6, "chars": true}},
+ {"hypothesis": "With a review class, reject narrow top-two margins as possible mixed intent.", "settings": {"threshold": 0.6, "reject": true, "margin": 0.4}},
+ {"hypothesis": "The fifth class missed a compound request. Intercept requests joined by and before suggesting a desk.", "settings": {"threshold": 0.6, "reject": true, "conjunction": true}}
 ]

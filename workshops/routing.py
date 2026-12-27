@@ -30,7 +30,10 @@ def experiment(cfg, split, folder, number):
         raise ValueError("duplicate or missing message")
     keys = [f"{split}-{i+1:02}" for i in range(len(panel))]
     gold = {k:r[0] for k,r in zip(keys,panel,strict=True)}
-    encoder = TfidfVectorizer()
+    if cfg.get("chars"):
+        encoder = TfidfVectorizer(analyzer="char_wb",ngram_range=(3,5))
+    else:
+        encoder = TfidfVectorizer(stop_words="english" if cfg.get("stop") else None)
     x = encoder.fit_transform(texts)
     model = LogisticRegression(alpha=.1,max_iter=1000,tol=1e-7).fit(x,labels)
     weights = digest([encoder.vocabulary_,encoder.idf_.tolist(),model.coef_.tolist(),
@@ -41,6 +44,10 @@ def experiment(cfg, split, folder, number):
         p = model.predict_proba(v)[0]
         best = str(model.classes_[p.argmax()])
         decision = best if v.nnz and max(p)>=cfg["threshold"] else "review"
+        if cfg.get("conjunction") and " and " in text.lower():
+            decision = "review"
+        if cfg.get("margin") and max(p)-sorted(p)[-2] < cfg["margin"]:
+            decision = "review"
         answers[key] = decision
         evidence[key] = [text,best,float(max(p))]
     return gold,[dict(seed=0,answers=answers,weights=weights,evidence=evidence)],dict(
