@@ -26,3 +26,16 @@ class Views(unittest.TestCase):
             order = [int(i) for batch in batches(ids, 3, 48) for i in batch]
             self.assertEqual(len(order), 384)
             self.assertEqual({order.count(i) for i in ids}, {passes})
+
+class Accounting(unittest.TestCase):
+    def test_view_and_pair_results(self):
+        from summarize import score
+
+        rows = [r for r in inventory() if r["split"] == "validation"]
+        guesses = {r["id"]: [1, 0, 0] for r in rows}
+        marks = score(rows, guesses)
+        self.assertEqual((marks["misses"], marks["pairs"]), (32, 8))
+        self.assertAlmostEqual(marks["f1"], 1 / 6)
+        guesses.pop(rows[0]["id"])
+        with self.assertRaises(ValueError):
+            score(rows, guesses)
