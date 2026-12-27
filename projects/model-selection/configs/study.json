@@ -1,0 +1,13 @@
+{
+  "features": {
+    "modernbert": ["answerdotai/ModernBERT-base", "8949b909ec900327062f0ebf497f51aef5e6f0c8", "mean"],
+    "qwen": ["Qwen/Qwen3-0.6B", "c1899de289a04d12100db370d81485cdf75e47ca", "last"],
+    "lfm": ["LiquidAI/LFM2-350M", "f37d3f5c8c5484bc01dad379a595cf4c68c4e70e", "last"]
+  },
+  "methods": ["majority", "tfidf", "modernbert", "qwen", "lfm"],
+  "C": 10.0,
+  "batch": 8,
+  "threads": 3,
+  "min_gain": 0.05,
+  "minimum_recall": 0.5
+}
