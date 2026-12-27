@@ -15,5 +15,13 @@
     ],
     "recipes": "a94a6747330fed63f09947fac23da14b597d704d91f4b28f2a68492af5c821b9",
     "reason": "The 896-label teacher leads imitation with fewer labels than the bigger teacher. Compare to the original student and direct access to the same extra labels. Only claim a benefit from imitation if it beats both by two points and loses on no seed."
+  },
+  "routing": {
+    "rounds": [
+      1,
+      12
+    ],
+    "recipes": "7f018c22c5282867f984f3116f9d5e252306b562091a002c74feaf22540f3bb2",
+    "reason": "Both round 7 and 11 qualify, but the desk list with a hiring check covers 21 correct requests against 11 and 14. Lock the standard-library rule alongside the original classifier. Retain review as the fallback."
   }
 }
